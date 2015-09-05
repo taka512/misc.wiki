@@ -4,6 +4,6 @@
 
 ## topics
 
-[ack](ack)
-[bootstrap](bootstrap)
-[casperjs](casperjs)
+* [ack](ack)
+* [bootstrap](bootstrap)
+* [casperjs](casperjs)
