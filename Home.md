@@ -15,7 +15,7 @@
 
 ## geo
 
-* [位置基礎](geo|)
+* [位置基礎](geo)
 * [google place api](google_place_api)
 * [グーグルマップAPI](google_map_api)
 
