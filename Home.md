@@ -63,3 +63,11 @@ http://www.cyberagent.co.jp/technology/ca_tech/report/8507376.html
 * [[sqs|amazon sqs]]
 * [[ec2|amazon ec2]]
 * [[s3|amazon s3]]
+
+# ops
+
+* [CentOS6](centos6)
+* [CentOS7](centos7)
+* [yum](yum)
+* [ubuntu](ubuntu)
+* [vagrant](vagrant)
