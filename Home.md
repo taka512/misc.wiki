@@ -37,7 +37,6 @@
 ## php
 
 * [composer](composer)
-* [DateTimeの使い方](datetime)
 * [Goutteの使い方](goutte)
 * [Guzzleの使い方](guzzle)
 * [PHP Doc](phpdoc)
