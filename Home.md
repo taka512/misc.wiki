@@ -15,6 +15,7 @@
 * [grafana](grafana)
 * [GrowthForecast](growthforecast)
 * [influxdb](influxdb)
+* [Jenkins](jenkins)
 * [kibana](kibana)
 * [mackerel](mackerel)
 * [MessagePack](message_pack)
