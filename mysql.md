@@ -30,9 +30,9 @@
 
 ## その他
 
-[[mysql_lock|MYSQLロック]]
+[MYSQLロック](mysql_lock)
 
-[[mysql_isolation|トランザクション分離レベル]]
+[トランザクション分離レベル](mysql_isolation)
 
 
 
