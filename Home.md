@@ -15,7 +15,7 @@
 * [grafana](grafana)
 * [GrowthForecast](growthforecast)
 * [influxdb](influxdb)
-* []()
+* [kibana](kibana)
 * []()
 
 ## javascript
