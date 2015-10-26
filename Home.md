@@ -13,6 +13,12 @@
 * [Angular JS](angularjs)
 * [Casper JS](casperjs)
 
+## geo
+
+* [[location_kiso|位置情報基礎]]
+* [[google_place_api|google place api]]
+* [[google_map_api|グーグルマップAPI]]
+
 ## aws
 
 ```
