@@ -15,9 +15,9 @@
 
 ## geo
 
-* [[location_kiso|位置情報基礎]]
-* [[google_place_api|google place api]]
-* [[google_map_api|グーグルマップAPI]]
+* [位置基礎](geo|)
+* [google place api](google_place_api)
+* [グーグルマップAPI](google_map_api)
 
 ## aws
 
