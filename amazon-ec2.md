@@ -5,8 +5,23 @@ amazon ec2についてのメモ
 
 ## 1. サーバ構築
 
-[[aws_build|awsサーバ構築]]
+# awsでサーバ構築
 
+
+# 1. 手順
+
+## 1.1 インスタンスを作成
+
+「Launch Instance」からamazonマーケットプレイスを選択してCentOsをインストール
+
+## 1.2 サーバ設定
+
+まずはログインする
+
+    $ chmod 600 symfony21.pem
+    $ ssh -i symfony21.pem root@ec2-176-32-66-48.ap-northeast-1.compute.amazonaws.com
+
+ログイン後にCentOSの設定
 
 ## 2. ssh接続
 
