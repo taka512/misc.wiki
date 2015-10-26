@@ -22,6 +22,7 @@
 * [mongoose](mongoose)
 * [rabbitmq](RabbitMQ)
 * [Redis](redis)
+* [Travis](travis)
 * [Treasure Data](treasure_data)
 * [Yconnect](yconnect)
 * [vim](vim)
