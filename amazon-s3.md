@@ -35,9 +35,6 @@ http://www.doreda.com.s3-website-ap-northeast-1.amazonaws.com/
 http://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region
 
 
-![](pic5.png)
-
-
 ## 3. s3をEC2にマウント
 
 s3fsを利用してEC2にs3バケットをマウントする。
