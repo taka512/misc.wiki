@@ -15,7 +15,6 @@
 * [grafana](grafana)
 * [GrowthForecast](growthforecast)
 * [influxdb](influxdb)
-
 * []()
 * []()
 
