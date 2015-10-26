@@ -23,6 +23,7 @@
 * [Redis](redis)
 * [Treasure Data](treasure_data)
 * [Yconnect](yconnect)
+* [vim](vim)
 
 ## middleware
 
@@ -30,6 +31,11 @@
 * [mongo](mongo)
 * [mysql](mysql)
 * [nginx](nginx)
+
+## ruby
+
+* [ruby](Ruby)
+
 
 ## javascript
 
