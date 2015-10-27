@@ -91,10 +91,10 @@ http://understeer.hatenablog.com/entry/2012/07/19/123050
 http://www.cyberagent.co.jp/technology/ca_tech/report/8507376.html
 ```
 
-* [[sns|amazon sns]]
-* [[sqs|amazon sqs]]
-* [[ec2|amazon ec2]]
-* [[s3|amazon s3]]
+* [[sns|amazon_sns]]
+* [[sqs|amazon_sqs]]
+* [[ec2|amazon_ec2]]
+* [[s3|amazon_s3]]
 
 # ops
 
