@@ -48,6 +48,16 @@
 
 * [ruby](Ruby)
 
+## python
+
+* [Python](python)
+* [uWsgi](uwsgi)
+* [virtualenv](python_virtualenv)
+* [pyramid](python_pyramid)
+* [flask](python_flask)
+* [tornado](python_tornado)
+* [Django](python_django)
+* [fabric](fabric)
 
 ## javascript
 
