@@ -155,3 +155,17 @@ $response->headers->setCookie(new Cookie('fanrk', $token, 0, '/', null, true, tr
         public function load(array $configs, ContainerBuilder $container)
         {
             var_dump($container->getParameterBag()->get('kernel.environment'))
+
+
+# そのうち見る
+
+## メンターズさんのソース
+
+https://github.com/phpmentors-jp/phpmentors-training-example-symfony
+
+
+## DDD設計
+
+DDDの設計の勉強になりそうなブログ
+
+http://masuda220.jugem.jp/?eid=335
