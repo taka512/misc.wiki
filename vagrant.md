@@ -16,6 +16,7 @@ http://www.vagrantup.com/downloads
 
 下記から使いたいOSを探す
 
+http://www.vagrantbox.es/
 https://atlas.hashicorp.com/boxes/search
 
 **box追加**
