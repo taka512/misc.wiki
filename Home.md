@@ -45,8 +45,6 @@
 * [ReflectionMethod](ReflectionMethod)
 * [slimフレームワーク](slim)
 
-## symfony2
-
 ## Symfony2
 
 * [Symfony2](symfony2)
