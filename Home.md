@@ -48,8 +48,6 @@
 ## Symfony2
 
 * [Symfony2](symfony2)
-* [Symfony2.7のメモ](symfony27_memo)
-* [Symfony2 コマンドメモ](symfony2_command)
 
 機能メモ
 
