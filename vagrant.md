@@ -2,12 +2,12 @@
 
 ## 1.  virtualboxのインストール
 
-https://www.virtualbox.org/wiki/Downloads
+https://www.virtualbox.org/wiki/Downloads  
 こっからダウンロードしてインストール
 
 ## 2. vagrantのインストール
 
-http://www.vagrantup.com/downloads
+http://www.vagrantup.com/downloads  
 こっからダウンロードしてインストールする
 
 ## 3. vagrantの操作
@@ -16,8 +16,8 @@ http://www.vagrantup.com/downloads
 
 下記から使いたいOSを探す
 
-http://www.vagrantbox.es/
-https://atlas.hashicorp.com/boxes/search
+http://www.vagrantbox.es/  
+https://atlas.hashicorp.com/boxes/search  
 
 **box追加**
 
