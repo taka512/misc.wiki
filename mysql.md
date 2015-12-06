@@ -51,6 +51,10 @@ http://www.geocities.jp/mickindex/database/db_optimize.html
 
 http://www.slideshare.net/yoku0825/mysql-33534542
 
+空きメモリの見方
+
+http://d.hatena.ne.jp/yohei-a/20151205/1449326703
+
 ## コマンドメモ
 
 ```
