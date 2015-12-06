@@ -51,6 +51,12 @@ http://www.geocities.jp/mickindex/database/db_optimize.html
 
 http://www.slideshare.net/yoku0825/mysql-33534542
 
+## コマンドメモ
+
+```
+show indexes in member;
+```
+
 
 ## my.cnfの定義例
 
