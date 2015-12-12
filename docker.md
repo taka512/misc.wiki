@@ -144,6 +144,21 @@ $ Ctrl+p, Ctrl+q
 $ sudo docker attach centos_test
 ```
 
+# docker hubにアップロードする例
+
+```
+$ docker run -t -i busy box
+$ docker ps -l
+$ docker commit 78730deca022 taka512/mybusybox
+$ ducker run -ti taka512/mybusybox
+sh-takahashi-m:.ssh sh-takahashi$ docker login
+Username: taka512
+Password: 
+Email: xx
+WARNING: login credentials saved in /Users/sh-takahashi/.docker/config.json
+Login Succeeded
+```
+
 # Dockerfile
 
 1行につき1つの操作を｛命令｝と｛引数｝でスペース区切りで記述。「#」から始まる行はコメントとして処理。
