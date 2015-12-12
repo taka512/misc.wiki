@@ -13,7 +13,7 @@ $ sudo service docker start
 
 ## macの場合
 
-https://www.docker.com/docker-toolbox
+http://qiita.com/hshimo/items/e24b1fbfbf775ec7c941
 
 # docker操作
 
@@ -208,4 +208,3 @@ CONTAINER ID        IMAGE               COMMAND                CREATED          
 
 「docker build」では「Dockerfile」の1行ごとにシェルが起動してDockerイメージに操作を行うため、カレントディレクトリや環境変数の変更が引き継がれない
 カレントディレクトリは「Dockerfile」の「WORKDIR」、環境変数は「ENV」で指定
-
