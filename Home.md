@@ -4,6 +4,7 @@
 * [api](api)
 * [bootstrap](bootstrap)
 * [Docker](docker)
+* [Docker Compose](docker_compose)
 * [elasticsearch](elasticsearch)
 * [fluentd](fluentd)
 * [git-flow](git-flow)
