@@ -244,3 +244,15 @@ sudo systemctl disable httpd.service
 ```
 /etc/resolv.conf
 ```
+
+**ifconfigは廃止**
+
+```
+ip addr show
+```
+
+**nwの設定**
+
+```
+nmtui
+```
