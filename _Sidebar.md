@@ -4,5 +4,4 @@
 
 ### other
 
-* [ag](ag)
 * [mac](mac)
