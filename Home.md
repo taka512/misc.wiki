@@ -1,6 +1,5 @@
 ## topics
 
-* [ack](ack)
 * [api](api)
 * [bootstrap](bootstrap)
 * [Docker](docker)
