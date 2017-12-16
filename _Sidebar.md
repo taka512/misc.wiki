@@ -1,3 +1,3 @@
 ### aws
 
-[amazon_ec2](ec2)
+[ec2](aws_ec2)
