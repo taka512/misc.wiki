@@ -4,4 +4,5 @@
 
 ### other
 
+* [atom](atom)
 * [mac](mac)
