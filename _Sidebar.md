@@ -1,8 +1,8 @@
 ### aws
 
-[ec2](aws_ec2)
+* [ec2](aws_ec2)
 
 ### other
 
-[ag](ag)
-[mac](mac)
+* [ag](ag)
+* [mac](mac)
