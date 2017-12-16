@@ -65,11 +65,8 @@
 
 ## javascript
 
-* [Angular JS](angularjs)
-* [Backbonejs](backbonejs)
 * [Casper JS](casperjs)
 * [Javascript](javascript)
-* [Knockoutjs](knockoutjs)
 * [Nodejs](nodejs)
 
 ## geo
