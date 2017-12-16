@@ -1,3 +1,0 @@
-# Angularjs
-
-http://angularjs.org/
