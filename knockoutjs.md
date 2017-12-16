@@ -1,1 +1,0 @@
-http://kojs.sukobuto.com/docs/introduction
