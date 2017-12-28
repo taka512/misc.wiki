@@ -11,3 +11,7 @@ https://nuclide.io/
 split-diff
 
 https://atom.io/packages/split-diff
+
+## linter php
+
+https://atom.io/packages/linter-php
