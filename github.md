@@ -1,7 +1,7 @@
 # 鍵作る
 
 ```
-ssh-keygen -t rsa -C "your_email@example.com"
+ssh-keygen -t rsa
 ```
 
 # 設定
