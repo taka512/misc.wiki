@@ -10,12 +10,15 @@ systemctl start mariadb
 systemctl enable mariadb.service
 ```
 
-## ユーザ追加
+## 初期設定
 
-    create database coh2;
-    GRANT ALL PRIVILEGES ON coh2.* TO coh2@localhost IDENTIFIED BY 'coh2pass';
-    FLUSH PRIVILEGES;
+sampleデータベースとアクセス可能なユーザ追加
 
+```
+create database sample;
+GRANT ALL PRIVILEGES ON sample.* TO user@localhost IDENTIFIED BY 'samplepass';
+FLUSH PRIVILEGES;
+```
 ## dump
 
 フルバックアップ
