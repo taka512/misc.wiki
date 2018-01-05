@@ -5,4 +5,5 @@
 ### other
 
 * [atom](atom)
+* [centos7](centos7)
 * [mac](mac)
