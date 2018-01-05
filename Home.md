@@ -40,7 +40,6 @@
 * [PHP Doc](phpdoc)
 * [PHP unit](phpunit)
 * [ReflectionMethod](ReflectionMethod)
-* [slimフレームワーク](slim)
 
 ## Symfony2
 
