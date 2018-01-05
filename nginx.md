@@ -47,6 +47,7 @@ yum install --enablerepo=remi-php72 php-fpm
 vi /etc/php-fpm.d/www.conf
 user = nginx
 group = common
+listen = /var/run/php-fpm/php-fpm.sock
 ```
 
 サービス登録
