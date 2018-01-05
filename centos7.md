@@ -6,6 +6,41 @@
 
 https://blog.apar.jp/linux/194/
 
+## 1.1 ログインアカウントとグループの追加
+
+```
+# groupadd -g 500 common
+# useradd -u 500 -g 500 xxxx
+# passwd xxxxx
+```
+
+## 1.2 sudoファイルにグループ追加
+
+グループにsudo権限を追加
+
+```
+# vi /etc/sudoers
+or
+# visudo
+%common ALL=(ALL)       ALL
+```
+
+## 1.3 rootでログインできないようにsshの設定
+
+```
+# vi /etc/ssh/sshd_config
+# パスワードでのrootアカウントへのログインを不可
+PermitRootLogin without-password
+# パスワード無しでのログインを不許可
+PermitEmptyPasswords no
+# パスワードでのログインを許可
+PasswordAuthentication yes
+
+# sshdを再起動
+systemctl start sshd.service
+```
+
+
 ## 1.1 基本コマンドのインストール
 
 ```
