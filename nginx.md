@@ -1,15 +1,19 @@
-# Nginx
+# Nginxについてあれこれ
 
 # インストール
 
+PHPサーバとしてPHP FPMと共に
+
 ## yum repo作成
 
-    // vi /etc/yum.repos.d/nginx.repo 
-    [nginx]
-    name=nginx repo
-    baseurl=http://nginx.org/packages/centos/$releasever/$basearch/
-    gpgcheck=0
-    enabled=1
+```
+// vi /etc/yum.repos.d/nginx.repo 
+[nginx]
+name=nginx repo
+baseurl=http://nginx.org/packages/centos/$releasever/$basearch/
+gpgcheck=0
+enabled=1
+```
 
 ## インストール
 
