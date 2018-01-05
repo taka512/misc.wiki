@@ -60,47 +60,27 @@ systemctl enable php-fpm.service
 
 ## 設定
 
+とりあえず、phpが使えるだけの基本的な設定
+
 ```
-vi /etc/nginx/conf.d/default.conf 
-    server {
-        listen       80;
-        server_name  localhost;
-        root         /usr/share/nginx/html;
-        index        index.php;
-        charset      utf-8;
-        access_log   /var/log/nginx/host.access.log;
-        error_log    /var/log/nginx/host.error.log;
+# cat /etc/nginx/conf.d/default.conf
+server {
+    listen 80;
+    server_name fudosan.online;
+    root /usr/share/nginx/html/;
+    index index.php index.html index.htm;
 
-        #error_page  404              /404.html;
-        location / {
-            if (!-e $request_filename) {
-                rewrite ^/(.*)$ /app_dev.php?q=$1 last;
-            }
-        }
-
-        # redirect server error pages to the static page /50x.html
-        #
-        error_page   500 502 503 504  /50x.html;
-        location = /50x.html {
-            root   /usr/share/nginx/html;
-        }
-
-        # pass the PHP scripts to FastCGI server listening on 127.0.0.1:9000
-        location ~ \.php$ {
-            # fastcgi_pass    unix:/var/run/php5-fpm.sock;
-            fastcgi_pass    127.0.0.1:9000;
-            fastcgi_index   index.php;
-            include         fastcgi_params;
-            fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        }
-
-        # deny access to .htaccess files, if Apache's document root
-        # concurs with nginx's one
-        #
-        location ~ /\.ht {
-            deny  all;
-        }
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
     }
 
-   // /etc/php-fpm.d/www.conf
+    location ~ \.php$ {
+        fastcgi_split_path_info ^(.+\.php)(/.+)$;
+        fastcgi_pass unix:/var/run/php-fpm/php-fpm.sock;
+        fastcgi_index index.php;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_param PATH_INFO $fastcgi_path_info;
+        include fastcgi_params;
+    }
+}
 ```
