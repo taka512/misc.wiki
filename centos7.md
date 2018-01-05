@@ -168,12 +168,16 @@ echo test | mail -s hostname root
 
 ## 1.11 リポジトリの追加（64bit）
 
-http://qiita.com/tukiyo3/items/5ba50927b4891709ad82
-
 **epel**
 
 ```
 yum install epel-release
+```
+
+**remi**
+
+```
+yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
 ```
 
 ## 1.12 各種ミドルウェアインストール
@@ -211,7 +215,7 @@ yum -y install php-pecl-memcache
 
 ## コマンド
 
-### chkconfigはsystemctlに変更
+### systemctl
 
 *設定の参照*
 
@@ -234,23 +238,20 @@ systemctl disable firewalld.service
 *サービスの起動*
 
 ```
-# インストールされていなければ先にインストールします。
-sudo yum install httpd.x86_64
- 
-# apacheの起動
-sudo systemctl start httpd.service
+# 起動
+systemctl start httpd.service
  
 # ステータス表示
-sudo systemctl status httpd.service
+systemctl status httpd.service
  
 # 停止
-sudo systemctl stop httpd.service
+systemctl stop httpd.service
  
 # apacheの有効化
-sudo systemctl enable httpd.service
+systemctl enable httpd.service
  
 # apacheの無効化
-sudo systemctl disable httpd.service
+systemctl disable httpd.service
 ```
 
 ## 設定ファイル 
