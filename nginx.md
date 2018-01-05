@@ -2,7 +2,7 @@
 
 # インストール
 
-PHPサーバとしてPHP FPMと共に
+PHPサーバとしてPHP FPMと共にインストール設定する手順
 
 ## yum repo作成
 
@@ -17,15 +17,22 @@ enabled=1
 
 ## インストール
 
-    # yum install zlib-devel pcre-devel openssl-devel // 依存するモジュールのインストール
-    # yum install nginx
-    # chkconfig  nginx on
-    // php 使えるようにする
-    # yum install php-fpm
-    # chkconfig php-fpm on
-    # service php-fpm start
-    // 設定ファイルを書き換える
-    # service nginx start
+**nginx**
+
+```
+# yum install nginx
+# systemctl enable nginx.service
+# systemctl start nginx.service
+```
+
+**php-fpm**
+
+```
+yum install --enablerepo=remi,remi-php72 php-fpm
+```
+
+
+
 
 **参考**
 
