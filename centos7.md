@@ -186,13 +186,7 @@ yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
 
 [nginx](nginx)
 
-
-**php**
-
-```
-yum -y --enablerepo=remi-php72 install php php-devel php-mbstring php-pdo php-gd php-mysql
-```
-
+[php](php)
 
 **memcached**
 
