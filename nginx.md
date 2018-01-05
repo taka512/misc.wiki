@@ -48,6 +48,8 @@ vi /etc/php-fpm.d/www.conf
 user = nginx
 group = common
 listen = /var/run/php-fpm/php-fpm.sock
+listen.owner = nginx
+listen.group = common
 ```
 
 サービス登録
@@ -59,7 +61,7 @@ systemctl enable php-fpm.service
 ## 設定
 
 ```
-// vi /etc/nginx/conf.d/default.conf 
+vi /etc/nginx/conf.d/default.conf 
     server {
         listen       80;
         server_name  localhost;
