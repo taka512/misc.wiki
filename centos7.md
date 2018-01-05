@@ -182,18 +182,17 @@ yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
 
 ## 1.12 各種ミドルウェアインストール
 
+[mysql](mysql)
+
+[nginx](nginx)
+
+
 **php**
 
 ```
 yum -y --enablerepo=remi-php72 install php php-devel php-mbstring php-pdo php-gd php-mysql
 ```
 
-**MySQL（MariaDB）**
-
-```
-yum -y install mysql-devel
-yum -y install mysql-server
-```
 
 **memcached**
 
