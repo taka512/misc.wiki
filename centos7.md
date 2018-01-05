@@ -30,14 +30,14 @@ or
 ```
 # vi /etc/ssh/sshd_config
 # パスワードでのrootアカウントへのログインを不可
-PermitRootLogin without-password
+PermitRootLogin no
 # パスワード無しでのログインを不許可
 PermitEmptyPasswords no
 # パスワードでのログインを許可
 PasswordAuthentication yes
 
 # sshdを再起動
-systemctl start sshd.service
+systemctl restart sshd.service
 ```
 
 
