@@ -185,18 +185,7 @@ yum -y install http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
 **php**
 
 ```
-yum -y install php
-yum -y install php-devel
-yum -y install php-pdo
-yum -y install php-mysql
-yum -y install php-mbstring
-yum -y install php-mcrypt
-yum -y install php-gd
-yum -y install php-pear
-yum -y install php-pear-DB
-yum -y install php-pear-Auth-*
-yum -y install php-pecl-apc-devel
-yum -y install zlib-devel
+yum -y --enablerepo=remi-php72 install php php-devel php-mbstring php-pdo php-gd php-mysql
 ```
 
 **MySQL（MariaDB）**
