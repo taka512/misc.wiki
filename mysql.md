@@ -12,6 +12,12 @@ systemctl enable mariadb.service
 
 ## 初期設定
 
+以下のコマンドで不要ユーザ削除など
+
+```
+mysql_secure_installation
+```
+
 sampleデータベースとアクセス可能なユーザ追加
 
 ```
