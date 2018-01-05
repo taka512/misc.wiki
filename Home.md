@@ -90,10 +90,6 @@ http://www.cyberagent.co.jp/technology/ca_tech/report/8507376.html
 * [[ec2|amazon_ec2]]
 * [[s3|amazon_s3]]
 
-# ops
-
-* [yum](yum)
-* [ubuntu](ubuntu)
 
 
 ## その他
