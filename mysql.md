@@ -1,5 +1,14 @@
 # MYSQL
 
+# インストール
+
+```
+yum -y install mariadb mariadb-server
+
+# サービスを起動
+systemctl start mariadb
+systemctl enable mariadb.service
+```
 
 ## ユーザ追加
 
