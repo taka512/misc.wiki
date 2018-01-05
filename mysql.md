@@ -44,6 +44,13 @@ create database sample;
 GRANT ALL PRIVILEGES ON sample.* TO user@localhost IDENTIFIED BY 'pass';
 FLUSH PRIVILEGES;
 ```
+
+# コマンドメモ
+
+```
+show indexes in member;
+```
+
 ## dump
 
 フルバックアップ
@@ -72,7 +79,7 @@ mysql -u root -p < dump.sql
 mysql -u root データベース名 < dump.sql 
 ```
 
-## その他
+# その他
 
 [MYSQLロック](mysql_lock)
 
@@ -81,7 +88,7 @@ mysql -u root データベース名 < dump.sql
 
 
 
-## チューニング
+# チューニング
 
 mysqlチューニング  
 http://www.slideshare.net/yoku0825/mysql-31789267
@@ -95,11 +102,7 @@ http://www.slideshare.net/yoku0825/mysql-33534542
 空きメモリの見方  
 http://d.hatena.ne.jp/yohei-a/20151205/1449326703
 
-## コマンドメモ
 
-```
-show indexes in member;
-```
 
 
 ## my.cnfの定義例
