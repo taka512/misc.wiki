@@ -28,7 +28,9 @@ enabled=1
 **php-fpm**
 
 ```
-yum install --enablerepo=remi,remi-php72 php-fpm
+yum install --enablerepo=remi-php72 php-fpm
+systemctl start php-fpm.service
+systemctl enable php-fpm.service
 ```
 
 
