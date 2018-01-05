@@ -40,22 +40,20 @@ PasswordAuthentication yes
 systemctl restart sshd.service
 ```
 
-
-## 1.1 基本コマンドのインストール
+## 1.4 基本コマンドのインストール
 
 ```
 yum -y groupinstall base
 yum -y groupinstall network-tools
 ```
 
-
-## 1.2 yumアップグレード
+## 1.5 yumアップグレード
 
 ```
 yum -y upgrade
 ```
 
-## 1.3 不要サービスの停止
+## 1.6 不要サービスの停止
 
 ```
 systemctl disable abrt-ccpp
@@ -71,7 +69,7 @@ systemctl disable mdmonitor
 systemctl disable dmraid-activation
 ```
 
-## 1.4 SELinux無効設定
+## 1.7 SELinux無効設定
 
 ```
 vi /etc/sysconfig/selinux
@@ -81,7 +79,7 @@ SELINUX=enforcing
 SELINUX=disabled
 ```
 
-## 1.5 firewalld設定
+## 1.8 firewalld設定
 
 **現在の設定の確認**
 
@@ -105,7 +103,7 @@ firewall-cmd --add-service=https --zone=public --permanent
 firewall-cmd --reload
 ```
 
-## 1.6 Chrony設定（NTP）
+## 1.9 Chrony設定（NTP）
 
 ```
 #初回は手動で時間合わせをします。
@@ -129,7 +127,7 @@ systemctl restart chronyd
 systemctl enable chronyd
 ```
 
-## 1.7 Gmailリレー設定
+## 1.10 Gmailリレー設定
 
 ```
 # GmailのSMTP認証情報ファイルの作成
@@ -168,7 +166,7 @@ newaliases
 echo test | mail -s hostname root
 ```
 
-## 1.8 リポジトリの追加（64bit）
+## 1.11 リポジトリの追加（64bit）
 
 http://qiita.com/tukiyo3/items/5ba50927b4891709ad82
 
@@ -178,7 +176,7 @@ http://qiita.com/tukiyo3/items/5ba50927b4891709ad82
 yum install epel-release
 ```
 
-## 各種ミドルウェアインストール
+## 1.12 各種ミドルウェアインストール
 
 **php**
 
@@ -197,30 +195,19 @@ yum -y install php-pecl-apc-devel
 yum -y install zlib-devel
 ```
 
-## MySQL（MariaDB）
+**MySQL（MariaDB）**
 
 ```
 yum -y install mysql-devel
 yum -y install mysql-server
 ```
 
-## memcached
+**memcached**
 
 ```
 yum -y install memcached-devel
 yum -y install php-pecl-memcache
 ```
-
-# 変更点
-
-* カーネル3.10系の採用
-* デフォルトで選択されているインストールが『最小限のインストール』になった。そのままインストールすると、ifconfigコマンド(ip aで代用可)すら入っていない。
-* firewallの設定はfirewall-cmd、firewall-configになった。これらのコマンドの後ろでiptablesが設定される。
-* serviceコマンド、chkconfigコマンドが、systemctlコマンドに統合
-* ruby2.0、python2.7.5、php5.4, openjdk7、gcc-4.8.x
-* Apache2.4、MariaDB5.5、PostgreSQL9.2
-* NICの名前が、eth0→enp0s3、eth1→enp0s8 に変更（名前は環境によって違うようです）
-* ntpd が chronyd に変更
 
 ## コマンド
 
