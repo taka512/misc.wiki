@@ -2,10 +2,29 @@
 
 # インストール
 
+インストール
+
 ```
 yum -y install mariadb mariadb-server
+```
 
-# サービスを起動
+設定追加
+```
+vi /etc/my.cnf
+[mysqld]
+# charset
+character-set-server=utf8mb4
+skip-character-set-client-handshake
+
+# slow log
+slow_query_log=0
+slow_query_log_file=/var/log/mysql/slow.log
+long_query_time=1
+```
+
+
+サービスを起動
+```
 systemctl start mariadb
 systemctl enable mariadb.service
 ```
