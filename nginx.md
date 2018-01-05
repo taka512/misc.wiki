@@ -4,7 +4,7 @@
 
 PHPサーバとしてPHP FPMと共にインストール設定する手順
 
-## yum repo作成
+## yum設定追加
 
 ```
 // vi /etc/yum.repos.d/nginx.repo 
@@ -55,20 +55,10 @@ systemctl start php-fpm.service
 systemctl enable php-fpm.service
 ```
 
-
-
-
-**参考**
-
-    # nginxからリバースプロクシすると127.0.0.1になってしまうが
-    # 下記を入れるとforward~からホスト名をとってきてくれる
-    # 今回は入れてない
-    # aptitude install libapache2-mod-rpaf 
-    # /etc/init.d/nginx start
-
 ## 設定
 
-    // vi /etc/nginx/conf.d/default.conf 
+```
+// vi /etc/nginx/conf.d/default.conf 
     server {
         listen       80;
         server_name  localhost;
@@ -110,3 +100,4 @@ systemctl enable php-fpm.service
     }
 
    // /etc/php-fpm.d/www.conf
+```
