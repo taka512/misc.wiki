@@ -41,29 +41,36 @@ sampleデータベースとアクセス可能なユーザ追加
 
 ```
 create database sample;
-GRANT ALL PRIVILEGES ON sample.* TO user@localhost IDENTIFIED BY 'samplepass';
+GRANT ALL PRIVILEGES ON sample.* TO user@localhost IDENTIFIED BY 'pass';
 FLUSH PRIVILEGES;
 ```
 ## dump
 
 フルバックアップ
 
-    mysqldump -u root -x --all-databases > dump.sql
+```
+mysqldump -u root -x --all-databases > dump.sql
+```
 
 データベース(テーブル)個別バックアップ
 
-    mysqldump -u root database [tables] > dump.sql
+```
+mysqldump -u root database [tables] > dump.sql
+```
 
 ## restore
 
 フルバックアップの復元
 
-    mysql -u root -p < dump.sql 
+```
+mysql -u root -p < dump.sql 
+```
 
 データベース指定の復元
 
-    mysql -u root データベース名 < dump.sql 
-
+```
+mysql -u root データベース名 < dump.sql 
+```
 
 ## その他
 
@@ -76,20 +83,16 @@ FLUSH PRIVILEGES;
 
 ## チューニング
 
-
-mysqlチューニング
+mysqlチューニング  
 http://www.slideshare.net/yoku0825/mysql-31789267
 
-SQL
-
+SQL  
 http://www.geocities.jp/mickindex/database/db_optimize.html
 
-プロファイル
-
+プロファイル  
 http://www.slideshare.net/yoku0825/mysql-33534542
 
-空きメモリの見方
-
+空きメモリの見方  
 http://d.hatena.ne.jp/yohei-a/20151205/1449326703
 
 ## コマンドメモ
