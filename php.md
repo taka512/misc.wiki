@@ -3,7 +3,7 @@
 # インストール
 
 ```
-yum -y --enablerepo=remi-php72 install php php-devel php-mbstring php-pdo php-gd php-mysql
+yum -y --enablerepo=remi-php72 install php php-devel php-mbstring php-pdo php-gd php-mysql php-xml
 ```
 
 設定
