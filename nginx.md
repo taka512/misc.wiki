@@ -21,6 +21,16 @@ enabled=1
 
 ```
 # yum install nginx
+```
+nginxのグループをcommonに変更
+
+```
+usermod -g common nginx
+```
+
+サービス起動
+
+```
 # systemctl enable nginx.service
 # systemctl start nginx.service
 ```
@@ -29,6 +39,18 @@ enabled=1
 
 ```
 yum install --enablerepo=remi-php72 php-fpm
+```
+
+設定を変更
+
+```
+vi /etc/php-fpm.d/www.conf
+user = nginx
+group = common
+```
+
+サービス登録
+```
 systemctl start php-fpm.service
 systemctl enable php-fpm.service
 ```
