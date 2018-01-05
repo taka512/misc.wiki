@@ -29,8 +29,7 @@
 
 * [memcached](memcached)
 * [mongo](mongo)
-* [mysql](mysql)
-* [nginx](nginx)
+
 
 ## php
 
