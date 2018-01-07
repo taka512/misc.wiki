@@ -16,6 +16,7 @@
 
 * [atom](atom)
 * [mac](mac)
+* [vim](vim)
 
 ### php
 
