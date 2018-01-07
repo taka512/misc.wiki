@@ -13,13 +13,16 @@ yum -y install mariadb mariadb-server
 vi /etc/my.cnf
 [mysqld]
 # charset
-character-set-server=utf8mb4
+character-set-server=utf8
 skip-character-set-client-handshake
 
 # slow log
 slow_query_log=0
 slow_query_log_file=/var/log/mysql/slow.log
 long_query_time=1
+
+[client]
+default-character-set=utf8
 ```
 
 
