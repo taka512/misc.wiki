@@ -23,7 +23,7 @@
 * [Travis](travis)
 * [Treasure Data](treasure_data)
 * [Yconnect](yconnect)
-* [vim](vim)
+
 
 ## middleware
 
