@@ -12,3 +12,18 @@ php composer.phar create-project slim/slim-skeleton sample_slim
 
 
 ## 2. twigを使う
+
+
+# tips
+
+## 404ステータスで文字列表示
+
+```
+$app->get('/', function ($request, $response, $args) {
+    return $response->withStatus(200)->write('Hello World!');
+});
+```
+
+## 404リダイレクト
+
+
