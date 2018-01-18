@@ -20,10 +20,14 @@ php composer.phar create-project slim/slim-skeleton sample_slim
 
 ```
 $app->get('/', function ($request, $response, $args) {
-    return $response->withStatus(200)->write('Hello World!');
+    return $response->withStatus(404)->write('Hello World!');
 });
 ```
 
-## 404リダイレクト
+## デフォルトの404テンプレート
+
+```
+return $this->container->get('notFoundHandler')($request, $response);
+```
 
 
