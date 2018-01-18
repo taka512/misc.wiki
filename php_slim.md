@@ -11,7 +11,15 @@ php composer.phar create-project slim/slim-skeleton sample_slim
 
 
 
-## 2. twigを使う
+# twigを使う
+
+# DBを使う
+
+## Eloquent
+
+https://github.com/illuminate/database
+
+https://laravel.com/docs/5.4/eloquent
 
 
 # tips
