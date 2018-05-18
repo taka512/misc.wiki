@@ -176,7 +176,14 @@ WARNING: login credentials saved in /Users/sh-takahashi/.docker/config.json
 Login Succeeded
 ```
 
-# Dockerfile
+# コンテナ定義の作成
+
+## 参考
+
+コンテナサイズの中身
+http://tech.innovator.jp.net/entry/2017/12/06/000000
+
+## Dockerfile
 
 1行につき1つの操作を｛命令｝と｛引数｝でスペース区切りで記述。「#」から始まる行はコメントとして処理。
 
