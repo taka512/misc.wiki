@@ -2,8 +2,6 @@
 
 * [api](api)
 * [bootstrap](bootstrap)
-* [Docker](docker)
-* [Docker Compose](docker_compose)
 * [elasticsearch](elasticsearch)
 * [fluentd](fluentd)
 * [git-flow](git-flow)
@@ -86,7 +84,6 @@ http://www.cyberagent.co.jp/technology/ca_tech/report/8507376.html
 
 * [[sns|amazon_sns]]
 * [[sqs|amazon_sqs]]
-* [[ec2|amazon_ec2]]
 * [[s3|amazon_s3]]
 
 
