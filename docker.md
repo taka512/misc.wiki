@@ -1,6 +1,6 @@
 # docker操作
 
-## コマンドチートシート
+## 情報表示
 
 ```
 ## List Docker CLI commands
@@ -11,9 +11,6 @@ docker container --help
 docker --version
 docker version
 docker info
-
-## Execute Docker image
-docker run hello-world
 
 ## List Docker images
 docker image ls
