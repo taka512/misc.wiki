@@ -180,8 +180,8 @@ Login Succeeded
 
 ## 参考
 
-コンテナサイズの中身
-http://tech.innovator.jp.net/entry/2017/12/06/000000
+dockerイメージのダイエット  
+https://blog.hanhans.net/2017/12/13/multistage-php-build/
 
 ## Dockerfile
 
