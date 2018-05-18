@@ -1,20 +1,3 @@
-# Docker
-
-# インストール
-
-```
-# epel インストール
-$ sudo yum install epel-release
-# dockerをインストール
-$ sudo yum install docker-io
-$ sudo chkconfig docker on
-$ sudo service docker start
-```
-
-## macの場合
-
-http://qiita.com/hshimo/items/e24b1fbfbf775ec7c941
-
 # docker操作
 
 ## docker環境の情報を表示
