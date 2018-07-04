@@ -1,0 +1,93 @@
+# terraform
+
+GCP,AWSなどのクラウドの構成管理ツール
+
+## マニュアル
+
+AWS関係のリソース
+https://www.terraform.io/docs/providers/aws/index.html
+
+
+## コマンド
+
+```
+初期化
+terraform init
+
+計画実行
+terraform plan
+適用
+terraform apply
+
+現在の状態表示
+terraform show
+
+リソースの廃棄（削除）
+terraform destroy
+```
+
+状態管理用ファイル
+
+terraform.tfstate
+
+## 明示的依存
+
+```
+resource "aws_instance" "example" {
+  ami           = "ami-2757f631"
+  instance_type = "t2.micro"
+
+  # Tells Terraform that this EC2 instance must be created only after the
+  # S3 bucket has been created.
+  depends_on = ["aws_s3_bucket.example"]
+}
+```
+
+## 変数
+
+変数ファイル
+
+terraform.tfvars
+
+```
+$ terraform apply \
+  -var-file="secret.tfvars" \
+  -var-file="production.tfvars"
+```
+
+リスト
+
+```
+# implicitly by using brackets [...]
+variable "cidrs" { default = [] }
+
+# explicitly
+variable "cidrs" { type = "list" }
+You can specify lists in a terraform.tfvars file:
+
+cidrs = [ "10.0.0.0/16", "10.1.0.0/16" ]
+```
+
+マップ
+
+```
+variable "amis" {
+  type = "map"
+  default = {
+    "us-east-1" = "ami-b374d5a5"
+    "us-west-2" = "ami-4b32be2b"
+  }
+}
+
+resource "aws_instance" "example" {
+  ami           = "${lookup(var.amis, var.region)}"
+  instance_type = "t2.micro"
+}
+```
+
+
+
+
+## Provisioners
+
+https://www.terraform.io/docs/provisioners/index.html
