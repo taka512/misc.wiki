@@ -4,7 +4,10 @@ GCP,AWSなどのクラウドの構成管理ツール
 
 ## マニュアル
 
-AWS関係のリソース
+コマンドオプション　　
+https://www.terraform.io/docs/commands/index.html
+
+AWS関係のリソース  
 https://www.terraform.io/docs/providers/aws/index.html
 
 
