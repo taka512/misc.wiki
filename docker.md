@@ -1,71 +1,94 @@
 # dockerコマンド
 
-## 情報表示
+## 全体
 
 ```
-## List Docker CLI commands
-docker
-docker container --help
+docker login
+docker logout
 
-## Display Docker version and info
-docker --version
-docker version
-docker info
+docker system prune 不要なコンテナ/イメージの削除
+-a 全て
+-f 強制的
 
-## List Docker images
-docker image ls
-
-## List Docker containers (running, all, all in quiet mode)
-docker container ls
-docker container ls --all
-docker container ls -aq
+docker build -t [生成するイメージ名:タグ] [Dockerfileの場所] イメージの作成
+-f dockerfile名の指定
 ```
 
-## 操作
+## image系コマンド
 
 ```
-docker build -t friendlyhello .  # Create image using this directory's Dockerfile
-docker run -p 4000:80 friendlyhello  # Run "friendlyname" mapping port 4000 to 80
-docker run -d -p 4000:80 friendlyhello         # Same thing, but in detached mode
-docker container ls                                # List all running containers
-docker container ls -a             # List all containers, even those not running
-docker container stop <hash>           # Gracefully stop the specified container
-docker container kill <hash>         # Force shutdown of the specified container
-docker container rm <hash>        # Remove specified container from this machine
-docker container rm $(docker container ls -a -q)         # Remove all containers
-docker image ls -a                             # List all images on this machine
-docker image rm <image id>            # Remove specified image from this machine
-docker image rm $(docker image ls -a -q)   # Remove all images from this machine
-docker login             # Log in this CLI session using your Docker credentials
-docker tag <image> username/repository:tag  # Tag <image> for upload to registry
-docker push username/repository:tag            # Upload tagged image to registry
-docker run username/repository:tag                   # Run image from a registry
+docker image pull centos:7  イメージを取得
+docker image pull gcr.io/tensorflow/tensorflow イメージ取得（url指定)
+docker image pull centos -a   全てのタグ取得
+docker image ls   イメージ表示
+-a 全て表示
+-q IDのみ表示
+docker image inspect mysql:5.5  イメージの詳細表示
+docker image tag nginx hoge/hoge:3 [アップロードするレジストリ] イメージにタグをつける
+docker image rm nginx   イメージ削除
+docker image prune   未使用イメージ削除
+-a 全て
+-f 強制的
+docker image push  hoge/hoge:2  イメージプッシュ
+docker image import exportしたtarファイルからイメージを作成
+docker image save イメージをtar出力
+docker image load saveしたtarからイメージを作成
 ```
 
 
-## dockerのイメージを取得
-
-Hubからダウンロードしたイメージはローカルキャッシュと呼ぶ
-
-**書式**
+## container系コマンド
 
 ```
-docker pull ｛イメージ名｝:｛タグ名｝
+docker container run -it --name=hoge centos /bin/cal コンテナ作成/起動
+-a 標準出力などをアタッチ
+-d バックグラウンド実行
+-i コンテナの標準入力を開く
+-t 端末デバイス使用
+-h コンテナ自身のホスト名を指定
+-p=[ip:ip] ホストとコンテナのポートをマッピング
+-c= 使用するCPU比率(分母は1024)
+-m= 使用するメモリ（m,g単位)
+-v=[/dir:/dir] ホストとコンテナのディレクトリを共有
+-e= 環境変数を指定
+-u= ユーザ名またはUIDを指定
+--env-file= 環境変数をファイル名で指定
+--workdir= 作業ディレクトリを指定
+--name= コンテナに名前をつける
+--rm コンテナ実行後に自動削除
+--restart= コンテナ実行結果で再実行を行うコマンド
+--add-host=hostname:ip コンテナの/etc/hostsに追加
+--dns= コンテナのDNSサーバを指定
+docker container start コンテナ起動
+docker container stop コンテナ停止
+docker container restart コンテナ再起動
+docker container pause コンテナ一時停止
+docker container unpause コンテナ再開
+docker container rm コンテナ削除
+docker container ls コンテナ表示
+-a 全て表示
+-q idのみ表示
+-f= 表示結果をフィルタリング
+docker container stats コンテナの稼働状況確認
+docker container top コンテナのプロセス状況確認
+docker container port コンテナのポート状況確認
+docker container rename コンテナ名の変更
+docker container cp コンテナ内のファイルをコピー
+docker container diff コンテナ操作の差分確認
+docker container commit コンテナからイメージ作成
+docker container export コンテナからtarファイル出力
 ```
 
-**イメージ名**
-
-イメージは下記から探す。大体のイメージにはlatestタグが設定されている
-
-https://registry.hub.docker.com/
-
-
-**実行例**
+## network系コマンド
 
 ```
-# CentOSの最新イメージをダウンロード
-$ sudo docker pull centos:latest
+docker network ls ネットワーク表示
+docker network create ネットワーク作成
+docker network connect ネットワークへ接続
+docker network disconnect ネットワークから切断
+docker network inspect ネットワーク状態表示
+docker network rm ネットワーク削除
 ```
+
 
 ## ローカルキャッシュ一覧を表示
 
