@@ -89,7 +89,7 @@ docker network inspect ネットワーク状態表示
 docker network rm ネットワーク削除
 ```
 
-# dockerコマンド操作
+# dockerコマンド詳細
 
 ## dockerコンテナを作成
 
@@ -122,23 +122,6 @@ $ sudo docker run -it --name centos_test centos /bin/bash
 $ sudo docker run -d -p 80:80 --name centos_test centos
 ```
 
-## dockerコンテナを起動
-
-**書式**
-
-```
-docker start [-i] ｛コンテナー名｝|｛コンテナーID｝
-```
-
-
-
-
-## dockerコンテナ一覧
-
-```
-$ sudo docker ps -a
-```
-
 ## Dockerイメージを作成
 
 **書式**
@@ -153,22 +136,8 @@ docker commit ｛コンテナー名|コンテナーID｝ [｛ユーザー名｝/
 $ sudo docker commit centos_test taka/centos
 ```
 
-## Dockerコンテナを停止
 
-```
-$ sudo docker stop 
-```
-
-## Dockerコンテナ/イメージを削除
-
-```
-# コンテナを削除
-$ sudo docker rm centos_test
-# イメージを削除
-$ sudo docker rmi taka/centos
-```
-
-# docker hubにアップロードする例
+## docker hubにアップロードする例
 
 ```
 $ docker run -t -i busy box
@@ -247,9 +216,11 @@ CONTAINER ID        IMAGE               COMMAND                CREATED          
 0e49edb9afd4        taka/test1:1.0      "/bin/sh -c '/usr/sb   7 seconds ago       Up 5 seconds        0.0.0.0:80->80/tcp   nginx3
 ```
 
+## docker-compose
 
 
-# マルチステージビルド
+
+## マルチステージビルド
 
 生成過程のコンテナと実行環境をわけて実行環境のコンテナサイズを削減する
 
