@@ -247,7 +247,7 @@ CONTAINER ID        IMAGE               COMMAND                CREATED          
 0e49edb9afd4        taka/test1:1.0      "/bin/sh -c '/usr/sb   7 seconds ago       Up 5 seconds        0.0.0.0:80->80/tcp   nginx3
 ```
 
-※ 「CMD」の場合は「docker run」で実行するコマンドを上書きできるが、「ENTRYPOINT」の場合は上書きできない
+
 
 # マルチステージビルド
 
@@ -261,10 +261,3 @@ FROM xxxx
 COPY --from=builder /xxx .
 ENTRYPOINT ["./xxx"]
 ```
-
-
-## tips
-
-
-「docker build」では「Dockerfile」の1行ごとにシェルが起動してDockerイメージに操作を行うため、カレントディレクトリや環境変数の変更が引き継がれない
-カレントディレクトリは「Dockerfile」の「WORKDIR」、環境変数は「ENV」で指定
