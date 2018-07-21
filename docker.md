@@ -1,4 +1,4 @@
-# dockerコマンド
+# dockerコマンド一覧
 
 ## 全体
 
@@ -89,12 +89,7 @@ docker network inspect ネットワーク状態表示
 docker network rm ネットワーク削除
 ```
 
-
-## ローカルキャッシュ一覧を表示
-
-```
-$ sudo docker images
-```
+# dockerコマンド操作
 
 ## dockerコンテナを作成
 
@@ -173,17 +168,6 @@ $ sudo docker rm centos_test
 $ sudo docker rmi taka/centos
 ```
 
-## Docker中断/再開
-
-exitだと終了するので中断はctrl～で抜けて再接続したい場合はattachする
-
-```
-# 中断
-$ Ctrl+p, Ctrl+q
-# 再開
-$ sudo docker attach centos_test
-```
-
 # docker hubにアップロードする例
 
 ```
@@ -199,12 +183,7 @@ WARNING: login credentials saved in /Users/sh-takahashi/.docker/config.json
 Login Succeeded
 ```
 
-# コンテナ定義の作成
-
-## 参考
-
-dockerイメージのダイエット  
-https://blog.hanhans.net/2017/12/13/multistage-php-build/
+# イメージの作成
 
 ## Dockerfile
 
@@ -219,17 +198,23 @@ https://blog.hanhans.net/2017/12/13/multistage-php-build/
 
 | 命令 | 用途 |
 | ------ | ------ |
-| FROM | 元となるDockerイメージの指定 |
-| MAINTAINER | 作成者の情報 |
-| RUN | コマンドの実行 |
-| ADD | ファイル／ディレクトリの追加 |
-| CMD | コンテナーの実行コマンド 1 |
-| ENTRYPOINT | コンテナーの実行コマンド 2 |
-| WORKDIR | 作業ディレクトリの指定 |
-| ENV | 環境変数の指定 |
-| USER | 実行ユーザーの指定 |
+| FROM | ベースイメージの指定 |
+| LABEL| ラベルを指定(作成者の情報など） |
+| RUN | イメージを作成するためのコマンド実行 |
+| CMD |コンテナでのコマンド実行 |
+| ENTRYPOINT | コンテナでのコマンド実行(run時に実行される） |
+| ONBUILD | ビルド完了後に実行される命令(ベースイメージとして利用) |
 | EXPOSE | ポートのエクスポート |
-| VOLUME | ボリュームのマウント |
+| ENV | 環境変数の指定 |
+| ADD | ホスト(orリモート)のファイルディレクトリをコンテナ内に追加 |
+| COPY | ホストのファイルディレクトリをコンテナ内に追加 |
+| VOLUME | ホストのディレクトリをコンテナ内にマウント |
+| USER | Dockerfile内のコマンド実行ユーザの指定 |
+| WORKDIR | 作業ディレクトリの指定 |
+| ARG | Dockerfile内の変数を設定 |
+| STOPSIGNAL | コンテナ終了時に送信するシグナルの設定 |
+| HEALTHCHECK | コンテナ内のプロセスのヘルスチェック |
+| SHELL | デフォルトシェルの指定 |
 
 **実行例**
 
@@ -263,6 +248,19 @@ CONTAINER ID        IMAGE               COMMAND                CREATED          
 ```
 
 ※ 「CMD」の場合は「docker run」で実行するコマンドを上書きできるが、「ENTRYPOINT」の場合は上書きできない
+
+# マルチステージビルド
+
+生成過程のコンテナと実行環境をわけて実行環境のコンテナサイズを削減する
+
+```
+FROM golang AS builder
+RUN xxxx
+
+FROM xxxx
+COPY --from=builder /xxx .
+ENTRYPOINT ["./xxx"]
+```
 
 
 ## tips
