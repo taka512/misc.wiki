@@ -1,6 +1,6 @@
-# dockerコマンド一覧
+# docker
 
-## 全体
+## コマンド
 
 ```
 docker login
@@ -14,7 +14,7 @@ docker build -t [生成するイメージ名:タグ] [Dockerfileの場所] イ�
 -f dockerfile名の指定
 ```
 
-## image系コマンド
+### image系コマンド
 
 ```
 docker image pull centos:7  イメージを取得
@@ -36,7 +36,7 @@ docker image load saveしたtarからイメージを作成
 ```
 
 
-## container系コマンド
+### container系コマンド
 
 ```
 docker container run -it --name=hoge centos /bin/cal コンテナ作成/起動
@@ -79,7 +79,7 @@ docker container export コンテナからtarファイル出力
 docker container logs コンテナのログ表示
 ```
 
-## network系コマンド
+### network系コマンド
 
 ```
 docker network ls ネットワーク表示
@@ -90,9 +90,9 @@ docker network inspect ネットワーク状態表示
 docker network rm ネットワーク削除
 ```
 
-# dockerコマンド詳細
+## dockerコマンド詳細
 
-## dockerコンテナを作成
+### dockerコンテナを作成
 
 **書式**
 
@@ -123,7 +123,7 @@ $ sudo docker run -it --name centos_test centos /bin/bash
 $ sudo docker run -d -p 80:80 --name centos_test centos
 ```
 
-## Dockerイメージを作成
+### Dockerイメージを作成
 
 **書式**
 
@@ -138,7 +138,7 @@ $ sudo docker commit centos_test taka/centos
 ```
 
 
-## docker hubにアップロードする例
+### docker hubにアップロードする例
 
 ```
 $ docker run -t -i busy box
@@ -153,7 +153,7 @@ WARNING: login credentials saved in /Users/sh-takahashi/.docker/config.json
 Login Succeeded
 ```
 
-# イメージの定義
+## 設定
 
 ## Dockerfile
 
@@ -217,10 +217,6 @@ CONTAINER ID        IMAGE               COMMAND                CREATED          
 0e49edb9afd4        taka/test1:1.0      "/bin/sh -c '/usr/sb   7 seconds ago       Up 5 seconds        0.0.0.0:80->80/tcp   nginx3
 ```
 
-## docker-compose
-
-
-
 ## マルチステージビルド
 
 生成過程のコンテナと実行環境をわけて実行環境のコンテナサイズを削減する
@@ -233,3 +229,58 @@ FROM xxxx
 COPY --from=builder /xxx .
 ENTRYPOINT ["./xxx"]
 ```
+
+# docker-compose
+
+## コマンド
+
+```
+docker-compose up コンテナ生成/起動
+-d バックグラウンド実行
+--build ビルド
+docker-compose stop コンテナ停止
+docker-compose ps コンテナの確認
+docker-compose logs コンテナログ一覧
+docker-compose run コンテナ実行
+docker-compose start コンテナ起動
+docker-compose stop コンテナ停止
+docker-compose restart コンテナ再起動
+docker-compose pause コンテナ中断
+docker-compose unpause コンテナ再開
+docker-compose port 公開ポートの表示
+docker-compose config 構成の確認
+docker-compose kill 実行中コンテナの強制停止
+docker-compose rm コンテナ削除
+docker-compose down リソースの削除
+```
+
+## 設定
+
+設定例
+
+```
+version: 3.3
+services:
+  web:
+    build: .
+  redis:
+    image: redis
+```
+
+## 項目
+
+```
+version docker engineのバージョンを指定する。（3.3ならdocker engineは17.xxみたいな事）
+ports ホストとコンテナのポートのマッピング
+expose ホストとコンテナのポートのマッピング(連携コンテナ内のみの設定）
+depends_on サービス起動の依存設定
+environment 環境変数指定
+env_file 環境変数をファイルで指定
+container_name コンテナ名設定
+labels コンテナ情報の設定
+volumes ホストディレクトリをコンテナにマウント
+volumes_from volmes設定の継承
+```
+
+
+
