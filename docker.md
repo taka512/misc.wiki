@@ -152,7 +152,7 @@ WARNING: login credentials saved in /Users/sh-takahashi/.docker/config.json
 Login Succeeded
 ```
 
-# イメージの作成
+# イメージの定義
 
 ## Dockerfile
 
