@@ -76,6 +76,7 @@ docker container cp コンテナ内のファイルをコピー
 docker container diff コンテナ操作の差分確認
 docker container commit コンテナからイメージ作成
 docker container export コンテナからtarファイル出力
+docker container logs コンテナのログ表示
 ```
 
 ## network系コマンド
