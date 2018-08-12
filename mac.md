@@ -13,15 +13,7 @@ brew install ag
 ```
 ## .vimrcの設定
 
-```
-syntax on
-set autoindent
-set expandtab
-set tabstop=4
-set shiftwidth=4
-set encoding=utf-8
-set softtabstop=0
-```
+vimの項目を参照
 
 ## スクショ
 
