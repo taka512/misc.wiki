@@ -7,12 +7,10 @@
 * [grafana](grafana)
 * [influxdb](influxdb)
 * [kibana](kibana)
-* [MessagePack](message_pack)
 
 ## middleware
 
 * [memcached](memcached)
-* [mongo](mongo)
 
 
 ## php
