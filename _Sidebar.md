@@ -19,7 +19,7 @@
 
 ### other
 
-* [vsc](vac)
+* [vsc](vsc)
 * [mac](mac)
 * [vim](vim)
 * [ssl](ssl)
