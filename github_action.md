@@ -1,0 +1,1 @@
+https://moneyforward.com/engineers_blog/2019/11/06/e2e-test-automation/
