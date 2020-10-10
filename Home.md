@@ -3,10 +3,7 @@
 * [api](api)
 * [bootstrap](bootstrap)
 * [elasticsearch](elasticsearch)
-* [fluentd](fluentd)
-* [git-flow](git-flow)
-* [git-daily](git-daily)
-* [github](github)
+
 * [golang](golang)
 * [grafana](grafana)
 * [GrowthForecast](growthforecast)
