@@ -9,7 +9,6 @@
 * [kibana](kibana)
 * [MessagePack](message_pack)
 * [rabbitmq](RabbitMQ)
-* [Treasure Data](treasure_data)
 * [Yconnect](yconnect)
 
 
