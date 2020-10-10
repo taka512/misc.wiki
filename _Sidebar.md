@@ -19,11 +19,12 @@
 
 ### other
 
-* [atom](atom)
+* [vsc](vac)
 * [mac](mac)
 * [vim](vim)
 * [ssl](ssl)
 * [makefile](makefile)
+* [github action](github_action)
 
 ### php
 
