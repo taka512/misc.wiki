@@ -1,0 +1,1 @@
+https://dev.classmethod.jp/articles/fully-understood-aws-waf-v2/
