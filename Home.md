@@ -34,9 +34,6 @@
 * [Symfony2](symfony2)
 
 
-## ruby
-
-* [ruby](Ruby)
 
 ## python
 
@@ -51,7 +48,6 @@
 
 ## javascript
 
-* [Casper JS](casperjs)
 * [Javascript](javascript)
 * [Nodejs](nodejs)
 
