@@ -5,6 +5,7 @@
 * [RDS](aws_rds)
 * [WAF](aws_waf)
 * [CLI](aws_cli)
+* [strage gateway](aws_storage_gateway )
 
 ## middleware
 
