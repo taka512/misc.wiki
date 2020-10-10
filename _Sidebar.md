@@ -4,6 +4,7 @@
 * [ec2](aws_ec2)
 * [RDS](aws_rds)
 * [WAF](aws_waf)
+* [CLI](aws_cli)
 
 ## middleware
 
