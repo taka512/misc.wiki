@@ -8,9 +8,6 @@
 * [influxdb](influxdb)
 * [kibana](kibana)
 * [MessagePack](message_pack)
-* [rabbitmq](RabbitMQ)
-* [Yconnect](yconnect)
-
 
 ## middleware
 
