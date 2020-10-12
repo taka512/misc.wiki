@@ -23,7 +23,7 @@ brew install jq
 
 ```
 $ brew install mysql-client
-「.zshrc」のPATHに「」を追加
+「.zshrc」のPATHに「/usr/local/opt/mysql-client/bin」を追加
 ```
 
 ## zshrc
