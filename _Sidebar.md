@@ -8,6 +8,7 @@
 * [SessionManager](aws_session_manager)
 * [StrageGateway](aws_storage_gateway)
 * [Fargate](aws_fargate)
+* [lambda](aws_lambda)
 
 ## middleware
 
