@@ -11,6 +11,13 @@
 ```
 brew install ag
 ```
+
+## jqインストール
+
+```
+brew install jq
+```
+
 ## .vimrcの設定
 
 vimの項目を参照
