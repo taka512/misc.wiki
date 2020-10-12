@@ -1,10 +1,10 @@
 ### aws
 
 * [aws](aws)
+* [CLI](aws_cli)
 * [ec2](aws_ec2)
 * [RDS](aws_rds)
 * [WAF](aws_waf)
-* [CLI](aws_cli)
 * [SessionManager](aws_session_manager)
 * [StrageGateway](aws_storage_gateway)
 * [Fargate](aws_fargate)
