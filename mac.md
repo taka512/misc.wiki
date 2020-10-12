@@ -15,6 +15,13 @@ brew install ag
 
 vimの項目を参照
 
+
+## zshrc
+
+```
+export PROMPT='%m:%F{green}%c%f %n$ '
+```
+
 ## スクショ
 
 **全画面**
