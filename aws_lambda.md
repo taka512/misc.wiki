@@ -1,0 +1,1 @@
+https://dev.classmethod.jp/articles/lambda-with-rds-tips/
