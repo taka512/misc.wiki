@@ -18,10 +18,13 @@ brew install ag
 brew install jq
 ```
 
-## .vimrcの設定
+## mysql-client
 
-vimの項目を参照
 
+```
+$ brew install mysql-client
+「.zshrc」のPATHに「」を追加
+```
 
 ## zshrc
 
