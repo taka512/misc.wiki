@@ -33,6 +33,7 @@
 * [OpenApi](openapi)
 * [OpenID](openid)
 * [Gis](gis)
+* [位置基礎](geo)
 
 ### php
 
