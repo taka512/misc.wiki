@@ -27,12 +27,6 @@
 
 * [Symfony2](symfony2)
 
-## javascript
-
-* [Javascript](javascript)
-* [Nodejs](nodejs)
-* [ReactHook](react_hook)
-
 ## geo
 
 * [位置基礎](geo)
