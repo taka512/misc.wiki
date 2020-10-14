@@ -31,6 +31,8 @@
 * [github](github)
 * [github action](github_action)
 * [OpenApi](openapi)
+* [OpenID](openid)
+* [Gis](gis)
 
 ### php
 
