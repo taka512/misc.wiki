@@ -17,6 +17,14 @@ or
 nodebrew install-binary stable
 ```
 
+有効化
+
+```
+nodebrew ls
+nodebrew use v14.13.1
+
+export PATH=$HOME/.nodebrew/current/bin:$PATH
+```
 
 ## Node で Promise
 
