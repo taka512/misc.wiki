@@ -1,13 +1,21 @@
-# Nodejs
+**Nodejs**
 
 http://nodejs.jp/
 
-
-http://jp.techcrunch.com/2013/05/07/20130507aws-offers-general-availability-for-node-js-the-popular-development-platform/
-
 ## インストール
 
-    yum install nodejs npm --enablerepo=epel
+```
+brew install nodebrew
+
+mkdir -p ~/.nodebrew/src
+
+nodebrew ls-remote
+nodebrew install-binary {version}
+or
+nodebrew install-binary latest
+or
+nodebrew install-binary stable
+```
 
 
 ## Node で Promise
