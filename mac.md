@@ -18,6 +18,12 @@ brew install ag
 brew install jq
 ```
 
+## nkfインストール
+
+```
+brew install nkf
+```
+
 ## mysql-client
 
 
