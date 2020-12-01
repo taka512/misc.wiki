@@ -39,7 +39,7 @@
 
 * [php](php)
 * [slim](php_slim)
-
+* [eloquent](Eloquent)
 
 ## javascript
 
