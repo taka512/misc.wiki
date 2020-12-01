@@ -1,3 +1,6 @@
+## docs
+
+https://code.visualstudio.com/docs
 
 ## 基本
 
