@@ -39,10 +39,11 @@
 
 * [php](php)
 * [slim](php_slim)
-* [eloquent](Eloquent)
+* [Eloquent](eloquent)
 
 ## javascript
 
 * [Javascript](javascript)
+* [Typescript](typescript)
 * [Nodejs](nodejs)
 * [ReactHook](react_hook)
