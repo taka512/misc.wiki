@@ -11,3 +11,6 @@ https://internet.watch.impress.co.jp/docs/news/1271298.html
 
 * ジオコーディングと住所データ
   * https://qiita.com/nyampire/items/d74dcde6e57f793ab0c1
+
+* 経産省発の 所や電話番号の正規化、ジオコーディングなどができる npm モジュール
+  * https://blog.geolonia.com/2020/05/29/imi-tools.html
