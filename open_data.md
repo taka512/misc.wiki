@@ -6,3 +6,5 @@
   * https://www.fukushihoken.metro.tokyo.lg.jp/kiban/machizukuri/bf_data.html
 * 総務省統計ダッシュボード
   * https://dashboard.e-stat.go.jp/providedDataList
+* 地域データ分析システム
+  * https://resas.go.jp/#/13/13101
