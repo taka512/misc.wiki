@@ -21,6 +21,7 @@
 * [docker](docker)
 * [terraform](terraform)
 * [packer](packer)
+* [circleci](circleci)
 
 ### other
 
