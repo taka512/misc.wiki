@@ -20,6 +20,7 @@
 * [centos7](centos7)
 * [docker](docker)
 * [terraform](terraform)
+* [packer](packer)
 
 ### other
 
