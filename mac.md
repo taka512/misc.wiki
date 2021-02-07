@@ -42,6 +42,7 @@ $ anyenv install --init
 $ anyenv install nodenv
 $ nodenv install -l
 $ nodenv install {バージョン番号}
+$ nodenv global
 ```
 
 
