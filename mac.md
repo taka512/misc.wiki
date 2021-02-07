@@ -32,6 +32,19 @@ $ brew install mysql-client
 「.zshrc」のPATHに「/usr/local/opt/mysql-client/bin」を追加
 ```
 
+## nodejsのインストール
+
+```
+$ brew install anyenv
+$ anyenv init
+「.zshrc」のPATHに「eval "$(anyenv init -)"」を追加
+$ anyenv install --init
+$ anyenv install nodenv
+$ nodenv install -l
+$ nodenv install {バージョン番号}
+```
+
+
 ## zshrc
 
 ```
