@@ -42,7 +42,7 @@
 
 * [php](php)
 * [slim](php_slim)
-* [Eloquent](eloquent)
+* [laravel](https://github.com/taka512/php_laravel/wiki)
 
 ## javascript
 
