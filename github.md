@@ -22,3 +22,8 @@ git rebase -i HEAD~X
 ```
 git reset --soft HEAD@{X}
 ```
+
+
+# git-split-diffs
+
+https://github.com/banga/git-split-diffs
