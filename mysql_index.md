@@ -87,8 +87,11 @@ for ($companyId = 1; $companyId <= 1000; $companyId++) {
 
 ## 基本的な事
 
+超基本的なことから改めて説明
+
 ### 単体のindexは複数は使われない
 ### 複合indexは順序が大事
+### varcharのindexは前方一致
 ### ユニークキーの長さは制限がある
 
 ```sql
@@ -97,14 +100,10 @@ CREATE TABLE db_name.tbl_name
   (col_name data_type UNIQUE, ...)
 ```
 
-
 ### 左辺値を関数にするとindexを使用しない
-### varcharのindexは前方一致
 ### floatよりDecimal
 
 floatだと「SELECT * FROM a WHERE f=0.9」が一致しない
-
-
 
 ## オプティマイザ
 
@@ -114,11 +113,11 @@ floatだと「SELECT * FROM a WHERE f=0.9」が一致しない
 
 カーディナリティの高いキーを左側に持ってくる
 
-### レンジを左にすると安定
+### レンジを左にすると安定しない
 
-日付みたいなデータを左に持ってくると
+日付みたいなデータを左に持ってくると、
 
-### 日付集計用index
+### 日付集計用indexを個別に貼った方が良いかも
 
 日付を個別に貼ると良い
 
