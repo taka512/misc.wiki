@@ -7,11 +7,78 @@ SELECT TABLE_NAME, TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH
   FROM information_schema.tables WHERE TABLE_NAME = 'テーブル名';
 ```
 
+# 検証
+
+## テーブル定義
+
+```sql
+CREATE TABLE `sample` (
+  `id` bigint NOT NULL AUTO_INCREMENT,
+  `company_id` int unsigned NOT NULL,
+  `warehouse_base_id` int unsigned NOT NULL,
+  `type_str` varchar(12) NOT NULL,
+  `type_int` int NOT NULL,
+  `type_tinyint` tinyint NOT NULL,
+  `type_float` float NOT NULL,
+  `type_decimal` decimal(6,2) NOT NULL,
+  `name` varchar(255) NOT NULL,
+  `data` text,
+  `created_at` datetime DEFAULT NULL,
+  `deleted_at` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4
+```
+## データ投入
+
+```php
+// 会社(1000) * 倉庫(10) * 日付(365) * 種別(4)
+$id = 1;
+for ($companyId = 1; $companyId <= 1000; $companyId++) {
+    $dbh->beginTransaction();
+    for ($wbId = 1; $wbId <= 10; $wbId++) {
+        $dt = new \DateTime('2020-01-01');
+        for ($day = 1; $day <= 365; $day++) {
+            for ($type = 1; $type <= 4; $type++) {
+                $stmt = $dbh->prepare($sql);
+                $stmt->bindValue(':company_id', $companyId);
+                $stmt->bindValue(':warehouse_base_id', $wbId);
+                $stmt->bindValue(':type_str', 'type'.$type);
+                $stmt->bindValue(':type_int', $type);
+                $stmt->bindValue(':type_tinyint', $type);
+                $stmt->bindValue(':type_float', $type.'.05');
+                $stmt->bindValue(':type_decimal', $type.'.05');
+                $stmt->bindValue(':name', str_repeat('HOGE', 50).$id);
+                $stmt->bindValue(':data', str_repeat('DATA', 200).$id);
+                $stmt->bindValue(':created_at', $dt->format('Y-m-d H:i:s'));
+                if (($id % 100) === 0) {
+                    $stmt->bindValue(':deleted_at', $dt->format('Y-m-d H:i:s'));
+                } else {
+                    $stmt->bindValue(':deleted_at', null);
+                }
+                $stmt->execute();
+                $id++;
+            }
+            $dt->modify('+1 day');
+        }
+    }
+    $dbh->commit();
+}
+```
+
+
 ## 基本的な事
 
 ### 単体のindexは複数は使われない
 ### 複合indexは順序が大事
 ### ユニークキーの長さは制限がある
+
+```sql
+CREATE UNIQUE INDEX uniqe_name ON sample (name)
+CREATE TABLE db_name.tbl_name
+  (col_name data_type UNIQUE, ...)
+```
+
+
 ### 左辺値を関数にするとindexを使用しない
 ### varcharのindexは前方一致
 ### floatよりDecimal
