@@ -12,7 +12,7 @@ SELECT TABLE_NAME, TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH
 ### 単体のindexは複数は使わない
 ### 複合indexは順序が大事
 ### ユニークキーの長さは制限がある
-
+### 左辺値を関数にするとindexを使用しない
 
 ## オプティマイザ戦略
 
