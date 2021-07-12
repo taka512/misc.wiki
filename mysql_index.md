@@ -9,7 +9,7 @@ SELECT TABLE_NAME, TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH
 
 ## 基本的な事
 
-### 単体のindexは複数は使わない
+### 単体のindexは複数は使われない
 ### 複合indexは順序が大事
 ### ユニークキーの長さは制限がある
 ### 左辺値を関数にするとindexを使用しない
