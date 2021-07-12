@@ -14,6 +14,7 @@ SELECT TABLE_NAME, TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH
 ### ユニークキーの長さは制限がある
 ### 左辺値を関数にするとindexを使用しない
 ### varcharのindexは前方一致
+### floatよりDecimal
 
 ## オプティマイザ戦略
 
