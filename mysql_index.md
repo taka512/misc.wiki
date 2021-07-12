@@ -13,6 +13,7 @@ SELECT TABLE_NAME, TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH
 ### 複合indexは順序が大事
 ### ユニークキーの長さは制限がある
 ### 左辺値を関数にするとindexを使用しない
+### varcharのindexは前方一致
 
 ## オプティマイザ戦略
 
