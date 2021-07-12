@@ -1,10 +1,22 @@
 # MySQL indexのメモ
 
-## テーブルに対するindexのサイズ算出
+## indexサイズの算出
+
+テーブルに対するindexのサイズ算出
 
 ```sql
-SELECT TABLE_NAME, TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH 
+SELECT TABLE_NAME, TABLE_ROWS, ROUND(DATA_LENGTH/1024/1024) Data_MB, ROUND(INDEX_LENGTH/1024/1024) Index_MB
   FROM information_schema.tables WHERE TABLE_NAME = 'テーブル名';
+```
+
+index別のサイズ
+
+```sql
+SELECT index_name, ROUND((SUM(stat_value) * @@innodb_page_size) / 1024 / 1024) MB
+  FROM mysql.innodb_index_stats
+WHERE table_name = 'テーブル名'
+  AND stat_name = 'size'
+GROUP BY  index_name
 ```
 
 ## オプティマイザの実行計画
