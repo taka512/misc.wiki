@@ -2,7 +2,7 @@
 
 ## indexサイズの算出
 
-テーブルに対するindexのサイズ算出
+テーブルに対するindexサイズ
 
 ```sql
 SELECT TABLE_NAME, TABLE_ROWS, ROUND(DATA_LENGTH/1024/1024) Data_MB, ROUND(INDEX_LENGTH/1024/1024) Index_MB
@@ -50,7 +50,7 @@ CREATE TABLE `sample` (
 ## データ投入
 
 ```php
-// 会社(1000) * 倉庫(10) * 日付(365) * 種別(4)
+// 会社(1000) * 倉庫(10) * 日付(365) * 種別(4) = 14,600,000件
 $id = 1;
 for ($companyId = 1; $companyId <= 1000; $companyId++) {
     $dbh->beginTransaction();
