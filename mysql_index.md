@@ -7,6 +7,14 @@ SELECT TABLE_NAME, TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH
   FROM information_schema.tables WHERE TABLE_NAME = 'テーブル名';
 ```
 
+## オプティマイザの実行計画
+
+```
+SET optimizer_trace='enabled=on';
+SELECT * FROM information_schema.optimizer_trace\G
+SET optimizer_trace='enabled=off';
+```
+
 # 検証
 
 ## テーブル定義
