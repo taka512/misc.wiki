@@ -16,5 +16,9 @@ SELECT TABLE_NAME, TABLE_ROWS, DATA_LENGTH, INDEX_LENGTH
 ### varcharのindexは前方一致
 ### floatよりDecimal
 
+floatだと「SELECT * FROM a WHERE f=0.9」が一致しない
+
+
+
 ## オプティマイザ戦略
 
