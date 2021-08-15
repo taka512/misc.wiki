@@ -48,6 +48,11 @@
 * [slim](php_slim)
 * [laravel](https://github.com/taka512/php_laravel/wiki)
 
+### golang
+
+- [golang](go)
+- [gRPC](go_grpc)
+
 ## javascript
 
 * [Javascript](javascript)
