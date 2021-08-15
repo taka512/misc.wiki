@@ -50,8 +50,8 @@
 
 ### golang
 
-- [golang](go)
-- [gRPC](go_grpc)
+- [golang](golang)
+
 
 ## javascript
 
