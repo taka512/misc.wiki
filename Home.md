@@ -3,7 +3,6 @@
 * [api](api)
 * [bootstrap](bootstrap)
 * [elasticsearch](elasticsearch)
-* [golang](golang)
 * [grafana](grafana)
 * [influxdb](influxdb)
 * [kibana](kibana)
