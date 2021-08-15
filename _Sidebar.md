@@ -10,6 +10,7 @@
 - [StrageGateway](aws_storage_gateway)
 - [Fargate](aws_fargate)
 - [lambda](aws_lambda)
+- [API gateway](aws_api_gateway)
 
 ## middleware
 
