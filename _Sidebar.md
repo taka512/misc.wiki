@@ -1,14 +1,15 @@
 ### aws
 
-* [aws](aws)
-* [CLI](aws_cli)
-* [ec2](aws_ec2)
-* [RDS](aws_rds)
-* [WAF](aws_waf)
-* [SessionManager](aws_session_manager)
-* [StrageGateway](aws_storage_gateway)
-* [Fargate](aws_fargate)
-* [lambda](aws_lambda)
+- [aws](aws)
+- [CLI](aws_cli)
+- [ec2](aws_ec2)
+- [ECS](aws_ecs)
+- [RDS](aws_rds)
+- [WAF](aws_waf)
+- [SessionManager](aws_session_manager)
+- [StrageGateway](aws_storage_gateway)
+- [Fargate](aws_fargate)
+- [lambda](aws_lambda)
 
 ## middleware
 
