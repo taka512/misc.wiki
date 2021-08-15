@@ -1,0 +1,1 @@
+- [AWS公式の無料EラーニングでAPI Gateway REST APIを網羅的に学ぶ](https://dev.classmethod.jp/articles/api-gateway-e-learning/)
