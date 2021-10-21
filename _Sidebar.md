@@ -27,6 +27,7 @@
 
 ### other
 
+* [jqコマンド](jq)
 * [vsc](vsc)
 * [mac](mac)
 * [vim](vim)
