@@ -45,6 +45,7 @@
 * [オープンデータ](open_data)
 * [mysql index](mysql_index)
 * [通知](notification)
+* [tips](tips)
 
 ### php
 
