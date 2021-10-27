@@ -17,6 +17,18 @@ https://www.itmedia.co.jp/news/articles/2108/23/news099.html
 
 https://engineering.mercari.com/blog/entry/20210810-mercari-shops-tech-stack/
 
+### freee api連携
+
+https://developer.freee.co.jp/
+
+### perfを用いたシステムのボトルネック解析方法
+
+https://ittechnicalmemos.blogspot.com/2019/09/perf.html
+
+### 目的に沿ったDocumentation as Codeをいかにして実現していくか / PHPerKaigi 2021
+
+https://speakerdeck.com/k1low/phperkaigi-2021
+
 ### 運用組織の考え方と設計
 
 https://speakerdeck.com/opelab/20210310-ssmjp-operation-organization
@@ -56,3 +68,12 @@ https://qiita.com/ishishow/items/c9b633d3d4d22db74a6d
 ### 会計システムのパターンランゲージ
 
 https://accounting-sys-pattern-language.hatenablog.com/
+
+### PHP Web Application Performance Tuning
+
+
+https://speakerdeck.com/seike460/php-web-application-performance-tuning?slide=50
+
+### 1000万件オーバーのレコードのデータをカジュアルに扱うための心構え
+
+https://joker1007.hatenablog.com/entry/2020/11/04/214646
