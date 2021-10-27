@@ -17,6 +17,10 @@ https://www.itmedia.co.jp/news/articles/2108/23/news099.html
 
 https://engineering.mercari.com/blog/entry/20210810-mercari-shops-tech-stack/
 
+### MySQLでプライマリキーをUUIDにする前に知っておいて欲しいこと
+
+https://techblog.raccoon.ne.jp/archives/1627262796.html
+
 ### メルカリShops の CI/CD と Pull Request 環境
 
 https://engineering.mercari.com/blog/entry/20210817-mercari-shops-ci-cd-pr-env/
@@ -32,3 +36,7 @@ https://zenn.dev/riku/books/36d9873ee1c0e6
 ### Performance Insights入門
 
 https://aws.amazon.com/jp/blogs/news/introduction-to-performance-insights-for-beginner/
+
+### Goでの並行処理を徹底解剖
+
+https://zenn.dev/hsaki/books/golang-concurrency
