@@ -48,3 +48,7 @@ https://speakerdeck.com/prog893/aws-startup-tech-meetup-number-3-kantankontenaro
 ### Go言語+gRPCをはじめから丁寧に解説してみた
 
 https://qiita.com/ishishow/items/c9b633d3d4d22db74a6d
+
+### 会計システムのパターンランゲージ
+
+https://accounting-sys-pattern-language.hatenablog.com/
