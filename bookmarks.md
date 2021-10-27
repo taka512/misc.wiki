@@ -17,6 +17,10 @@ https://www.itmedia.co.jp/news/articles/2108/23/news099.html
 
 https://engineering.mercari.com/blog/entry/20210810-mercari-shops-tech-stack/
 
+### 運用組織の考え方と設計
+
+https://speakerdeck.com/opelab/20210310-ssmjp-operation-organization
+
 ### MySQLでプライマリキーをUUIDにする前に知っておいて欲しいこと
 
 https://techblog.raccoon.ne.jp/archives/1627262796.html
