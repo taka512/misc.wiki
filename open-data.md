@@ -6,3 +6,9 @@
 
 
 https://info.gbiz.go.jp/index.html
+
+## Geolonia 住所データ
+
+全国の町丁目レベル（190,165件）の住所データをオープンデータとして公開
+
+https://geolonia.github.io/japanese-addresses/
