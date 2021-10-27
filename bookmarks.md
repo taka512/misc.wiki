@@ -40,3 +40,11 @@ https://aws.amazon.com/jp/blogs/news/introduction-to-performance-insights-for-be
 ### Goでの並行処理を徹底解剖
 
 https://zenn.dev/hsaki/books/golang-concurrency
+
+### 簡単コンテナロギング選手権
+
+https://speakerdeck.com/prog893/aws-startup-tech-meetup-number-3-kantankontenaroginguxuan-shou-quan
+
+### Go言語+gRPCをはじめから丁寧に解説してみた
+
+https://qiita.com/ishishow/items/c9b633d3d4d22db74a6d
