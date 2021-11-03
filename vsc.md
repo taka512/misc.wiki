@@ -2,6 +2,8 @@
 
 https://code.visualstudio.com/docs
 
+## initial
+
 ## 基本
 
 * 保存
