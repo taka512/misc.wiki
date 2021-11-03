@@ -1,5 +1,7 @@
 ### aws
 
+<details>
+
 - [aws](aws)
 - [CLI](aws_cli)
 - [ec2](aws_ec2)
@@ -12,18 +14,28 @@
 - [lambda](aws_lambda)
 - [API gateway](aws_api_gateway)
 
+</details>
+
 ## middleware
 
-* [mysql](mysql)
-* [nginx](nginx)
+<details>
+
+- [mysql](mysql)
+- [nginx](nginx)
+
+</details>
 
 ### ops
+
+<details>
 
 * [centos7](centos7)
 * [docker](docker)
 * [terraform](terraform)
 * [packer](packer)
 * [circleci](circleci)
+
+</details>
 
 ### other
 
@@ -48,18 +60,29 @@
 
 ### php
 
+<details>
+
 * [php](php)
 * [slim](php_slim)
 * [laravel](https://github.com/taka512/php_laravel/wiki)
 
+</details>
+
+
 ### golang
+
+<details>
 
 - [golang](golang)
 
+</details>
 
 ## javascript
+
+<details>
 
 * [Javascript](javascript)
 * [Typescript](typescript)
 * [Nodejs](nodejs)
 * [ReactHook](react_hook)
+</details>
