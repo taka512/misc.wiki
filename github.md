@@ -1,23 +1,27 @@
-# 鍵作る
+## initial
+
+### 鍵作る
 
 ```
 ssh-keygen -t rsa
 ```
 
-# 設定
+### 設定
 
 ```
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
 ```
 
-# コミットをまとめる
+## 操作
+
+### コミットをまとめる
 
 ```
 git rebase -i HEAD~X
 ```
 
-# コミットを取り消す
+### コミットを取り消す
 
 ```
 git reset --soft HEAD@{X}
