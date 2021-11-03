@@ -78,6 +78,8 @@ $ nodenv global {バージョン番号}
 
 ### aws初期設定
 
+- 初期設定は[こちら](https://github.com/taka512/memo/wiki/aws#initial)
+
 ## 操作
 
 ### スクショ
