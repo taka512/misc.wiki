@@ -32,7 +32,6 @@
 * [mac](mac)
 * [vim](vim)
 * [phpstorm](phpstorm)
-* [ssl](ssl)
 * [makefile](makefile)
 * [マイクロサービス](micro-service)
 * [github](github)
