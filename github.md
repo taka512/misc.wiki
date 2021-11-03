@@ -6,7 +6,11 @@
 ssh-keygen -t rsa
 ```
 
-### 設定
+### githubに鍵の登録
+
+- ログインしてアカウントの「setting」 -> 「SSH keys」に「~/.ssh/id_rsa.pub」の内容を登録
+
+### ローカルのアカウント設定
 
 ```
 $ git config --global user.name "John Doe"
