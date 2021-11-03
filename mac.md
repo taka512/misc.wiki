@@ -1,5 +1,11 @@
 macの細々としたtipsや設定のめも
 
+## 初期設定
+
+- chromeインストール
+- dockerインストール
+- terminalの設定
+
 ## brewを設定
 
 ```
