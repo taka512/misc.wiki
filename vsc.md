@@ -8,32 +8,39 @@ https://code.visualstudio.com/docs
 
 https://zenn.dev/ymasaoka/articles/10-extensions-useful-to-start-using-vscode
 
-- Rainbow CSV
-  - CSV や TSV などのようなカンマ (,) やタブをはじめ、セミコロン (;) やパイプで要素を区切ってあるファイルデータを色分けして強調表示
-* Docs Authoring Pack
-* Partial Diff
-* Bracket Pair Colorizer 2
-* EvilInspector
-* Trailing Spaces
-* indent-rainbow
-* GitHub Pull Requests and Issues
-* Path Autocomplete
-
-
-- Visual Studio IntelliCode
-  - IntelliCode は、使用する可能性が高いものを入力候補一覧の最上位に配置
-- Path Intellisense
-  - パス補完
-- HTMLHint
-  - HTML構文チェック
-- EvilInspector
-  - 全角空白検知
+- 入力支援
+  - Visual Studio IntelliCode
+    - IntelliCode は、使用する可能性が高いものを入力候補一覧の最上位に配置
+  - Path Autocomplete
+    - パス補完
+- 表示支援
+  - Rainbow CSV
+    - CSV や TSV などのようなカンマ (,) やタブをはじめ、セミコロン (;) やパイプで要素を区切ってあるファイルデータを色分けして強調表示
+- 操作
+  - Docs Authoring Pack
+    - Docs Authoring Pack は、docs.microsoft.com の Markdown の作成を支援する VS Code 拡張機能の集まり
+    - https://docs.microsoft.com/ja-jp/contribute/how-to-write-docs-auth-pack
+  - Partial Diff
+    - 選択部分だけ比較するなどのdiff支援
+    - https://marketplace.visualstudio.com/items?itemName=ryu1kn.partial-diff
+- チェック
+  - HTMLHint
+    - HTML構文チェック
+  - EvilInspector
+    - 全角空白検知
+  - Trailing Spaces
+    - 余分なスペース表示
 
 ### setting
 
 - Bracket Pair Colorizer
   - https://dev.classmethod.jp/articles/replace-bracket-pair-colorizer-2-to-vscode/
   - 設定画面で bracket と検索すれば簡単に見つけることができます。デフォルトでは無効化されていますのでチェックボックスを付け有効にしましょう。
+
+### github連携
+
+https://vscode.github.com/
+
 
 ## 基本
 
