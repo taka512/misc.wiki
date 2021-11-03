@@ -71,6 +71,12 @@ $ nodenv global {バージョン番号}
 - ダウンロードしたzipを解凍して「アプリケーション」フォルダに移動
 - 初期設定は[こちら](https://github.com/taka512/memo/wiki/vsc#initial)を参照
 
+### githubの初期設定
+
+- 初期設定は[こちら](https://github.com/taka512/memo/wiki/github#initial)
+- ssh鍵作る
+
+### aws初期設定
 
 ## 操作
 
