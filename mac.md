@@ -4,47 +4,47 @@ macの細々としたtipsや設定のめも
 
 - chromeインストール
 - dockerインストール
+- dropboxインストール
 - terminalの設定
 
-## brewを設定
+### brewを設定
 
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-## agを設定
+### agを設定
 
 ```
 brew install ag
 ```
 
-## jqインストール
+### jqインストール
 
 ```
 brew install jq
 ```
 
-## ghコマンドインストール
+### ghコマンドインストール
 
 ```
 brew install gh
 ```
 
-## nkfインストール
+### nkfインストール
 
 ```
 brew install nkf
 ```
 
-## mysql-client
-
+### mysql-clientインストール
 
 ```
 $ brew install mysql-client
 「.zshrc」のPATHに「/usr/local/opt/mysql-client/bin」を追加
 ```
 
-## nodejsのインストール
+### nodejsのインストール
 
 ```
 $ brew install anyenv
@@ -58,10 +58,11 @@ $ nodenv global {バージョン番号}
 ```
 
 
-## zshrc
+### zshrcの設定
 
 ```
-export PROMPT='%m:%F{green}%c%f %n$ '
+vi ~/.zshrc
+export PROMPT='%n$ '
 ```
 
 ## スクショ
