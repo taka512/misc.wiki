@@ -66,6 +66,12 @@ $ nodenv install {バージョン番号}
 $ nodenv global {バージョン番号}
 ```
 
+### VisualStudioCodeのインストール&設定
+
+- ダウンロードしたzipを解凍して「アプリケーション」フォルダに移動
+- 初期設定は[こちら](https://github.com/taka512/memo/wiki/vsc#initial)を参照
+
+
 ## 操作
 
 ### スクショ
