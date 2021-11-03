@@ -3,7 +3,6 @@
 <details>
 
 - [aws](aws)
-- [CLI](aws_cli)
 - [ec2](aws_ec2)
 - [ECS](aws_ecs)
 - [RDS](aws_rds)
