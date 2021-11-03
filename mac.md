@@ -8,6 +8,14 @@ macの細々としたtipsや設定のめも
 - terminalの設定
 - skackのインストール
 
+### zshrcの設定
+
+```
+vi ~/.zshrc
+export PROMPT='%n$ '
+export PATH=/opt/homebrew/bin:$PATH
+```
+
 ### brewを設定
 
 ```
@@ -56,14 +64,6 @@ $ anyenv install nodenv
 $ nodenv install -l
 $ nodenv install {バージョン番号}
 $ nodenv global {バージョン番号}
-```
-
-
-### zshrcの設定
-
-```
-vi ~/.zshrc
-export PROMPT='%n$ '
 ```
 
 ## 操作
