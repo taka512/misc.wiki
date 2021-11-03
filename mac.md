@@ -6,6 +6,7 @@ macの細々としたtipsや設定のめも
 - dockerインストール
 - dropboxインストール
 - terminalの設定
+- skackのインストール
 
 ### brewを設定
 
