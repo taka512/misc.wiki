@@ -1,4 +1,4 @@
-### aws
+## aws
 
 <details>
 
@@ -20,6 +20,7 @@
 <details>
 
 - [mysql](mysql)
+  - [mysql index](mysql_index)
 - [nginx](nginx)
 
 </details>
@@ -28,34 +29,34 @@
 
 <details>
 
-* [centos7](centos7)
-* [docker](docker)
-* [terraform](terraform)
-* [packer](packer)
-* [circleci](circleci)
+- [centos7](centos7)
+- [docker](docker)
+- [terraform](terraform)
+- [packer](packer)
+- [circleci](circleci)
 
 </details>
 
 ### other
 
-* [jqコマンド](jq)
-* [vsc](vsc)
-* [mac](mac)
-* [vim](vim)
-* [phpstorm](phpstorm)
-* [makefile](makefile)
-* [マイクロサービス](micro-service)
-* [github](github)
-* [github action](github_action)
-* [OpenApi](openapi)
-* [OpenData](open-data)
-* [OpenID](openid)
-* [Gis](gis)
-* [位置基礎](geo)
-* [オープンデータ](open_data)
-* [mysql index](mysql_index)
-* [通知](notification)
-* [tips](tips)
+- [mac](mac)
+  - [jqコマンド](jq)
+  - [vsc](vsc)
+  - [vim](vim)
+  - [tmux](tmux)
+- [makefile](makefile)
+- [phpstorm](phpstorm)
+- [マイクロサービス](micro-service)
+- [github](github)
+- [github action](github_action)
+- [OpenApi](openapi)
+- [OpenData](open-data)
+- [OpenID](openid)
+- [Gis](gis)
+- [位置基礎](geo)
+- [オープンデータ](open_data)
+- [通知](notification)
+- [tips](tips)
 
 ### php
 
