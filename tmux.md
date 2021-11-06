@@ -11,7 +11,9 @@ brew install tmux
 ### setup config
 
 ```
-vi ~/.tmux.con
+vi ~/.tmux.conf
+set-option -g default-terminal "screen-256color"
+set-option -g mouse on
 ```
 
 
