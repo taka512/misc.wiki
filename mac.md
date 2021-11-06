@@ -30,9 +30,7 @@ brew install ag
 
 ### jqインストール
 
-```
-brew install jq
-```
+初期設定は[こちら](https://github.com/taka512/memo/wiki/jq#initial)
 
 ### ghコマンドインストール
 
@@ -45,6 +43,10 @@ brew install gh
 ```
 brew install nkf
 ```
+
+### tmux
+
+初期設定は[こちら](https://github.com/taka512/memo/wiki/tmux#initial)
 
 ### mysql-clientインストール
 
