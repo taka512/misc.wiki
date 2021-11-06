@@ -1,4 +1,10 @@
-# jqコマンドあれこれ
+# jq
+
+## initial
+
+```
+brew install jq
+```
 
 ## 特定要素の取得
 
