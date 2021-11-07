@@ -1,6 +1,8 @@
-# vimについてあれこれ
+vimについてあれこれ
 
-# .vimrc
+## initial
+
+.vimrcの設定
 
 ```
 set encoding=utf-8
@@ -34,3 +36,8 @@ Hex Editor モードから脱出
 :%! xxd -r
 ```
 
+## 部分選択
+
+```
+ctrl-v
+```
