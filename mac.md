@@ -48,6 +48,10 @@ brew install nkf
 
 初期設定は[こちら](https://github.com/taka512/memo/wiki/tmux#initial)
 
+### vim
+
+初期設定は[こちら](https://github.com/taka512/memo/wiki/vim#initial)
+
 ### mysql-clientインストール
 
 ```
