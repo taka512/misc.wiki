@@ -12,7 +12,9 @@ brew install jq
 cat tmp.json | jq '.total_count'
 ```
 
-## 配列を分解
+## 配列の展開
+
+https://dev.classmethod.jp/articles/road-to-jq-master-apprentice/
 
 ```
 cat tmp.json | jq '.[]'
