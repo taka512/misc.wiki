@@ -20,7 +20,8 @@
 <details>
 
 - [mysql](mysql)
-  - [mysql index](mysql_index)
+  - [mysqlインデックス](mysql_index)
+  - [mysqlコマンド](mysql_command)
 - [nginx](nginx)
 
 </details>
