@@ -1,7 +1,5 @@
 ## aws
 
-<details>
-
 - [aws](aws)
 - [ec2](aws_ec2)
 - [ECS](aws_ecs)
@@ -13,18 +11,12 @@
 - [lambda](aws_lambda)
 - [API gateway](aws_api_gateway)
 
-</details>
-
 ## middleware
-
-<details>
 
 - [mysql](mysql)
   - [mysqlインデックス](mysql_index)
   - [mysqlコマンド](mysql_command)
 - [nginx](nginx)
-
-</details>
 
 ### ops
 
