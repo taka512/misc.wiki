@@ -12,6 +12,21 @@ brew install jq
 cat tmp.json | jq '.total_count'
 ```
 
+## 配列を分解
+
+```
+cat tmp.json | jq '.[]'
+```
+
+
+## ソート
+
+「-」をつけると降順にソート
+
+```
+cat tmp.json | jq 'sort_by(.company_id,-.warehouse_base_id)'
+```
+
 ## ダブルクォートを取り除く
 
 -rオプション を利用すると、ダブルクォートが取り除かれます。
