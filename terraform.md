@@ -11,21 +11,21 @@ https://www.terraform.io/docs/commands/index.html
 AWS関係のリソース  
 https://www.terraform.io/docs/providers/aws/index.html
 
-
 ## コマンド
 
 ```
 初期化
 terraform init
-
-計画実行
+構文チェック
+terraform validate
+インデント調整
+terraform fmt
+計画実行(dry-run)
 terraform plan
 適用
 terraform apply
-
 現在の状態表示
 terraform show
-
 リソースの廃棄（削除）
 terraform destroy
 ```
