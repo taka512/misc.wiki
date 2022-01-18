@@ -104,6 +104,24 @@
 - いろんなこと知ってるオブジェクトを作るな
 - https://qiita.com/QiitaD/items/93889aa550969522d6b6
 
+### YAGNI
+
+- You aren't gonna need it"
+- 必要になるまで実装するな
+- https://ja.wikipedia.org/wiki/YAGNI
+
+### DRY
+
+- Don't Repeat Yourself
+- 同じことを繰り返すな
+- https://ja.wikipedia.org/wiki/Don%27t_repeat_yourself
+
+### KISS
+
+- Keep it simple, stupid
+- シンプル is best
+- https://ja.wikipedia.org/wiki/KISSの原則
+
 ### laravel
 
 - facadeは使わない
