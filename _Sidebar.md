@@ -51,6 +51,7 @@
 - [通知](notification)
 - [tips](tips)
 - [architecture](architecture)
+- [コーディング規約](coding_rule)
 
 ### php
 
