@@ -50,7 +50,7 @@
 - [オープンデータ](open_data)
 - [通知](notification)
 - [tips](tips)
-- [architecture](architecture)
+- [アーキテクチャ/設計](architecture)
 - [コーディング規約](coding_rule)
 
 ### php
