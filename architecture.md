@@ -122,3 +122,12 @@
 - Keep it simple, stupid
 - シンプル is best
 - https://ja.wikipedia.org/wiki/KISSの原則
+
+### データベース
+
+- サロゲートキーをつける
+  - 履歴がbigint型、マスター系はint型
+- 日時カラムは「~_at」でdatetime型
+  - 作成、更新、削除は「created_at」,「updated_at」,「deleted_at」
+- 日付は「~_date」でdate型
+- 月は「~_month」でdate型で日付は01を指定する
