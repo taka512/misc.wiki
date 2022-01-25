@@ -55,14 +55,10 @@
 
 ### php
 
-<details>
-
-* [php](php)
-* [slim](php_slim)
-* [laravel](https://github.com/taka512/php_laravel/wiki)
-
-</details>
-
+- [php](php)
+- [slim](php_slim)
+- [laravel](https://github.com/taka512/php_laravel/wiki)
+- [tideway](tideway)
 
 ### golang
 
