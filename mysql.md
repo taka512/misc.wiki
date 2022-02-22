@@ -82,6 +82,24 @@ mysql -u root -p < dump.sql
 mysql -u root データベース名 < dump.sql 
 ```
 
+# テーブル定義
+
+- 外部キー
+- 日付の自動更新
+
+```
+CREATE TABLE `actual_report` (
+  `id` bigint NOT NULL AUTO_INCREMENT,
+  `company_id` int NOT NULL COMMENT '会社ID',
+  `target_date` date NOT NULL COMMENT '集計対象日',
+  `created_at` datetime DEFAULT CURRENT_TIMESTAMP COMMENT '作成日',
+  `updated_at` datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '更新日',
+  PRIMARY KEY (`id`),
+  FOREIGN KEY `fidx_actual_report_company` (company_id) REFERENCES companys(id) ON DELETE CASCADE,
+  KEY `idx_actual_report_company_date` (`company_id`,`target_date`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 
+```
+
 # その他
 
 [MYSQLロック](mysql_lock)
