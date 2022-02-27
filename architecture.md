@@ -1,8 +1,8 @@
-# 設計思想
+# DDD
 
-## DDD
-
-
+- [DDDはオブジェクト指向を利用してどのようにメンテナブルなコードを書くか](https://www.slideshare.net/koichiromatsuoka/ooc-2020-matsuoka)
+- [ドメイン駆動設計を用いてマイクロサービスに分割することを考える](https://qiita.com/tsukmr/items/1f8f68f7d9f28cd20380)
+- [これならできる！ドメイン駆動設計に役立つイベントストーミング](https://qiita.com/tsukmr/items/91f5be9ba1004c19ec26)
 
 # アークテクチャ
 
