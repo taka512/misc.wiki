@@ -267,6 +267,7 @@ services:
     build: .
   redis:
     image: redis
+  tty: true  # デーモン起動
 ```
 
 ## 項目
