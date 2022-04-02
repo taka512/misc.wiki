@@ -91,6 +91,7 @@ resource "aws_instance" "example" {
 
 ## link
 
+- [Terraform Course - Automate your AWS cloud infrastructure](https://www.youtube.com/watch?v=SLB_c_ayRMo)
 - [公式ドキュメント](https://www.terraform.io/language)
 - [完全初心者向けTerraform入門（AWS）](https://blog.dcs.co.jp/aws/20210401-terraformaws.html)
 - [複数AWSアカウントのインフラを同じコードで Terraform管理するプラクティス](https://tech.andpad.co.jp/entry/2021/11/25/170000)
