@@ -89,9 +89,8 @@ resource "aws_instance" "example" {
 }
 ```
 
+## link
 
-
-
-## Provisioners
-
-https://www.terraform.io/docs/provisioners/index.html
+- [公式ドキュメント](https://www.terraform.io/language)
+- [tfcmt で Terraform の CI/CD を改善する](https://zenn.dev/shunsuke_suzuki/articles/improve-terraform-cicd-with-tfcmt)
+  - tfcmt は terraform plan, apply の結果を GitHub の Pull Request (以下 PR) にコメントとして通知する CLI ツール
