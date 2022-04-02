@@ -12,6 +12,7 @@
   - [Terraform Course - Automate your AWS cloud infrastructure](https://www.youtube.com/watch?v=SLB_c_ayRMo&t=10s)
 - パフォーマンス
   - [Dockerに関するキャッシュたち](https://zenn.dev/masibw/articles/57a47a7381b9b3)
+  - [M1 Pro + Docker for Macが遅い](https://qiita.com/naomichi-y/items/1e676139e3f9fbc75d3c)
   - [Docker Desktop for Mac の遅い問題を解決 2022](https://qiita.com/ryuring/items/47d52e6c07f1ac24d065)
   - [Mutagen compose](https://qiita.com/JO95/items/15d01956ebf0b83fbdc4)
   - [「chmod」を不用意に使うとDockerイメージの容量が肥大化してしまう](https://gigazine.net/news/20220329-docker-copy-chmod-reduce-size/)
