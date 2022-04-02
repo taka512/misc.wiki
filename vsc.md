@@ -55,8 +55,8 @@ https://karaage.hatenadiary.jp/entry/2020/07/17/073000
 
 ## link
 
-* vscでできる事
-  * https://qiita.com/EaE/items/4ca1b35396eba682a86f
-* vsc拡張機能
-  * https://qiita.com/ucan-lab/items/e85931bf8276da43cc97
+- [vscでできる事](https://qiita.com/EaE/items/4ca1b35396eba682a86f)
+- [vsc拡張機能](https://qiita.com/ucan-lab/items/e85931bf8276da43cc97)
+- [GitHub+VSCodeでのMarkdownドキュメンテーションのプロジェクトルールを考える](https://zenn.dev/ttani/articles/github-vscode-documentation-rule)
+- [コマンドの実行結果を VS Code で開く方法](https://dev.classmethod.jp/articles/open-vscode-from-another-program-output/)
 
