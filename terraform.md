@@ -93,5 +93,7 @@ resource "aws_instance" "example" {
 
 - [公式ドキュメント](https://www.terraform.io/language)
 - [完全初心者向けTerraform入門（AWS）](https://blog.dcs.co.jp/aws/20210401-terraformaws.html)
+- [複数AWSアカウントのインフラを同じコードで Terraform管理するプラクティス](https://tech.andpad.co.jp/entry/2021/11/25/170000)
+- [Terraformのレビューを自動化するために、Conftestを導入してGithub ActionsでCIまで設定してみる](https://fukubaka0825.hatenablog.com/entry/2021/12/25/175431)
 - [tfcmt で Terraform の CI/CD を改善する](https://zenn.dev/shunsuke_suzuki/articles/improve-terraform-cicd-with-tfcmt)
   - tfcmt は terraform plan, apply の結果を GitHub の Pull Request (以下 PR) にコメントとして通知する CLI ツール
