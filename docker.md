@@ -15,6 +15,7 @@
   - [Mutagen compose](https://qiita.com/JO95/items/15d01956ebf0b83fbdc4)
   - [「chmod」を不用意に使うとDockerイメージの容量が肥大化してしまう](https://gigazine.net/news/20220329-docker-copy-chmod-reduce-size/)
   - [Named Volume: Macで使うVS CodeとRemote Containerの性能を大幅改善](https://www.keisuke69.net/entry/2021/09/15/104532)
+  - [Docker for Macの新しいファイルシステムVirtioFSを試してみた](https://zenn.dev/takc923/articles/1eb61e531e3704)
   - [virtiofs: Docker Desktop for Macを使ってる人はみんな今すぐvirtiofsを使うんだ！](https://www.keisuke69.net/entry/2022/03/25/083002)
 - other
   - [docker compose v2](https://zenn.dev/miroha/articles/whats-docker-compose-v2)
