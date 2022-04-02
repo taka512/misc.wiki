@@ -20,15 +20,11 @@
 
 ### ops
 
-<details>
-
 - [centos7](centos7)
 - [docker](docker)
 - [terraform](terraform)
 - [packer](packer)
 - [circleci](circleci)
-
-</details>
 
 ### other
 
@@ -64,18 +60,12 @@
 
 ### golang
 
-<details>
-
 - [golang](golang)
-
-</details>
 
 ## javascript
 
-<details>
-
-* [Javascript](javascript)
-* [Typescript](typescript)
-* [Nodejs](nodejs)
-* [ReactHook](react_hook)
-</details>
+- [Javascript](javascript)
+- [Typescript](typescript)
+- [Nodejs](nodejs)
+- [React](react)
+- [ReactHook](react_hook)
