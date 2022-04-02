@@ -98,3 +98,4 @@ resource "aws_instance" "example" {
 - [Terraform-Provider](https://hyoublog.com/2020/07/28/terraform-provider/)
 - [tfcmt で Terraform の CI/CD を改善する](https://zenn.dev/shunsuke_suzuki/articles/improve-terraform-cicd-with-tfcmt)
   - tfcmt は terraform plan, apply の結果を GitHub の Pull Request (以下 PR) にコメントとして通知する CLI ツール
+- [terraform cloud MedPeer SREチームによるAWSアカウント運用効率化](https://speakerdeck.com/reireias/improving-efficiency-of-aws-account-operations-by-medpeer-sre-team)
