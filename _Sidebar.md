@@ -52,6 +52,7 @@
 - [tips](tips)
 - [アーキテクチャ/設計](architecture)
 - [コーディング規約](coding_rule)
+- [データベース](database)
 
 ### php
 
