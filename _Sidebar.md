@@ -24,7 +24,6 @@
 
 - [centos7](centos7)
 - [docker](docker)
-  - [docker/command](docker-command)
 - [terraform](terraform)
 - [packer](packer)
 - [circleci](circleci)
