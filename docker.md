@@ -17,5 +17,6 @@
   - [Named Volume: Macで使うVS CodeとRemote Containerの性能を大幅改善](https://www.keisuke69.net/entry/2021/09/15/104532)
   - [virtiofs: Docker Desktop for Macを使ってる人はみんな今すぐvirtiofsを使うんだ！](https://www.keisuke69.net/entry/2022/03/25/083002)
 - other
+  - [docker compose v2](https://zenn.dev/miroha/articles/whats-docker-compose-v2)
   - [Multi-arch build and images, the simple way](https://www.docker.com/blog/multi-arch-build-and-images-the-simple-way/)
   - [Symfony Introducing Docker support](https://symfony.com/blog/introducing-docker-support)
