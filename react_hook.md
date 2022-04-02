@@ -1,5 +1,4 @@
-https://ja.reactjs.org/docs/hooks-effect.html
-
-https://qiita.com/seya/items/700184c0d4a52bc0d32b
-
-https://overreacted.io/ja/a-complete-guide-to-useeffect/
+- [React hooks公式ドキュメント](https://ja.reactjs.org/docs/hooks-effect.html)
+- [react-redux hooks 時代のContainerコンポーネン](https://qiita.com/seya/items/700184c0d4a52bc0d32b)
+- [useEffect完全ガイド](https://overreacted.io/ja/a-complete-guide-to-useeffect/)
+- [保守性の高いReact hooksコードの指針](https://zenn.dev/haniwa_www/articles/8ebacbd8e24321)
