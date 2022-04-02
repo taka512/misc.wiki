@@ -1,0 +1,1 @@
+- [Google Analytics 4 ガイド](https://ga4.guide/)
