@@ -11,6 +11,7 @@
 
 - [Gitワークフロー設計について](https://tech.isid.co.jp/entry/2022/01/24/Git%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%95%E3%83%AD%E3%83%BC%E8%A8%AD%E8%A8%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [GitHub Actions で簡単にバージョン番号付きリリースとリリースノートを作成する方法](https://zenn.dev/kounoike/articles/20220211-easy-generate-release-notes)
+- [Github Actions チートシート](https://zenn.dev/masaaania/articles/c930f2f755a577)
 
 ### CI(テスト/デプロイ)
 
@@ -19,6 +20,7 @@
 - [GitHub Actionsでデプロイを並列に実行させてCI/CDを高速化してみた](https://dev.classmethod.jp/articles/github-actions-parallel-deploy/)
 - [GitHub ActionsからECSとECRへのCI/CDを最小権限で実行したい](https://dev.classmethod.jp/articles/github-actions-ecs-ecr-minimum-iam-policy/)
 - [GitHub ActionsでDocker Buildするときのキャッシュテクニック](https://cockscomb.hatenablog.com/entry/2022/02/16/092538)
+- [GitHub Actionsを使ってコンテナ版AWS Lambdaにデプロイしてみた](https://dev.classmethod.jp/articles/deploying-to-aws-lambda-container-using-github-actions/)
 
 ### その他
 
