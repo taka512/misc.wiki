@@ -35,3 +35,7 @@ git reset --soft HEAD@{X}
 # git-split-diffs
 
 https://github.com/banga/git-split-diffs
+
+# 開発フロー
+
+- [Git-flow とデプロイ](https://bufferings.hatenablog.com/entry/2022/04/08/011145)
