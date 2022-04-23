@@ -1,9 +1,7 @@
-https://www.m3tech.blog/entry/2019/08/15/110000
-
-https://github.com/OpenAPITools/openapi-generator/blob/master/docs/generators/typescript-axios.md
-
-https://www.m3tech.blog/entry/2019/08/15/110000
-
-https://vadosware.io/post/quick-intro-to-manual-openapi-v3/
-
-https://openapi-generator.tech/docs/generators/typescript-axios/
+- [APIのコードを自動生成させたいだけならgRPCでなくてもよくない?](https://www.m3tech.blog/entry/2019/08/15/110000)
+- [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator/blob/master/docs/generators/typescript-axios.md)
+- [A Quick introduction to manual OpenAPI V3](https://vadosware.io/post/quick-intro-to-manual-openapi-v3/)
+- [Documentation for the typescript-axios Generator](https://openapi-generator.tech/docs/generators/typescript-axios/)
+- [ReadableなOpenAPI定義ファイルを書く](https://blog.nnn.dev/entry/2022/04/20/110000)
+- [OpenAPI Generator で API Client と型を自動生成した話](https://devblog.thebase.in/entry/2022/03/28/130016)
+- [【OpenAPI】APIスキーマから勝手に型がつくaxiosを作って幸せになる【openapi-typescript】](https://zenn.dev/sum0/articles/8e903ed05ba681)
