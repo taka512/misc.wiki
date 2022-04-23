@@ -1,0 +1,4 @@
+- [AWSの料金をSlackに報告してくれるBotを作成した話](https://techblog.zozo.com/entry/aws-billing-bot)
+- [AWS利用料金をSlackに円グラフ付きで投稿する ](https://future-architect.github.io/articles/20211015a/)
+- [Ruriko/aws-cost-notify-to-slack](https://github.com/furiko/aws-cost-notify-to-slack)
+- [AWS Billing Conductorによる価格のカスタマイズとコストの可視化](https://www.infoq.com/jp/news/2022/04/aws-billing-conductor-finops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
