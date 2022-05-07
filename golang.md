@@ -1,5 +1,6 @@
 # Golang
 
+- [Go導入リンク](https://qiita.com/morita-toyscreation/items/7130715e7ca4da932d9c)
 - [プログラミング言語Go完全入門](https://docs.google.com/presentation/d/1RVx8oeIMAWxbB7ZP2IcgZXnbZokjCmTUca-AbIpORGk/edit#slide=id.g4f417182ce_0_80)
 - [Go で使う Makefile の育て方](https://zenn.dev/rosylilly/articles/202105-go-makefile)
 - [echoフレームワーク](https://echo.labstack.com/guide/)
