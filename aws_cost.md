@@ -2,3 +2,4 @@
 - [AWS利用料金をSlackに円グラフ付きで投稿する ](https://future-architect.github.io/articles/20211015a/)
 - [Ruriko/aws-cost-notify-to-slack](https://github.com/furiko/aws-cost-notify-to-slack)
 - [AWS Billing Conductorによる価格のカスタマイズとコストの可視化](https://www.infoq.com/jp/news/2022/04/aws-billing-conductor-finops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+- [Cost Explorer API でアカウント毎に日別の請求額を取得する](https://qiita.com/hayao_k/items/3034456883c08325e398)
