@@ -1,0 +1,3 @@
+- [【AWS】SES構築について](https://qiita.com/y-okuhira/items/e0a393dc3b6cec653c76)
+- [AWS SESで信頼性の高いメール送信(SPF, DKIM, DMARC) with Terraform](https://cha-shu00.hatenablog.com/entry/2022/03/06/175823)
+- [そのメール、本当に届いてる？Amazon SESの運用で得た監視プラクティス](https://blog.cybozu.io/entry/2021/11/26/075846)
