@@ -4,6 +4,7 @@
 - [RESTful API の設計のキホン](https://speakerdeck.com/cside_/restful-api-falseshe-ji-falsekihon)
 - [日本の祝日 API を使って Slack に祝日の情報を通知しよう](https://qiita.com/seratch/items/d21dc8d71a47bd185970)
 - [Introducing the Google Forms API](https://developers.googleblog.com/2022/03/introducing-google-forms-api.html?linkId=8046544)
+- [RESTful API との比較で GraphQL API を作ることの難しさ](https://note.com/qsona/n/n8362e4721748)
 
 ```
 smarthr
