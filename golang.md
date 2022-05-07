@@ -5,3 +5,6 @@
 - [echoフレームワーク](https://echo.labstack.com/guide/)
 - [gRPC チュートリアル](https://github.com/ymmt2005/grpc-tutorial)
 - [GoのS3 ダウンロード処理で知っておくと良いこと - バックエンドパフォーマンス改善](https://zenn.dev/ichigo_dev/articles/2ff2ae3ce02e2a5f15da)
+- [2021/1 はじめてのGo言語でのAWS Lambdaの実装方法](https://www.cview.co.jp/cvcblog/2021.01.15.Pu1pTwLHNUXVe6dnNHrHc)
+- [Goでcsvを操作するための基本的な知識](https://zenn.dev/syo_yamamoto/articles/1fb502ef862490)
+- [Re: Goでcsvを操作するための基本的な知識](https://zenn.dev/mattn/articles/fd545a14b0ffdf)
