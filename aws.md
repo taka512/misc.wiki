@@ -26,3 +26,4 @@ https://dev.classmethod.jp/articles/tail-cloudwatch-logs-group/
 
 
 - [コードで学ぶAWS入門](https://tomomano.github.io/learn-aws-by-coding/)
+- [AWS のアーキテクチャ図サンプル](https://aws.amazon.com/jp/builders-flash/202204/way-to-draw-architecture/?awsf.filter-name=*all)
