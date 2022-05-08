@@ -66,8 +66,14 @@ https://www.terraform.io/language/values/locals
 
 ```
 locals {
-  web_left  = cidrsubnet(module.global_var.cidr_xxx, 8, 1)
-  web_right = cidrsubnet(module.global_var.cidr_xxx, 8, 2)
+  pub_left  = cidrsubnet(module.global_var.cidr_xxx, 8, 1)
+  pub_right = cidrsubnet(module.global_var.cidr_xxx, 8, 2)
+```
+
+以下のようにアクセスできる
+
+```
+local.pub_right
 ```
 
 ### 変数
