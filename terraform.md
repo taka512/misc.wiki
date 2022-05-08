@@ -34,20 +34,35 @@ terraform destroy
 
 terraform.tfstate
 
-## 明示的依存
+## 記述方法
+
+### グローバル変数
+
+https://troylindsayblog.wordpress.com/2018/04/12/one-way-to-implement-global-variables-in-terraform/
 
 ```
-resource "aws_instance" "example" {
-  ami           = "ami-2757f631"
-  instance_type = "t2.micro"
+tf_moduleとして定義
+// config/hoge.tf
+output "cidr_hoge" {
+  value = "10.10.0.0/16"
+}
 
-  # Tells Terraform that this EC2 instance must be created only after the
-  # S3 bucket has been created.
-  depends_on = ["aws_s3_bucket.example"]
+variables.tf に定義すると
+// variables.tf 
+module "global_var" {
+  source = "../config"
 }
 ```
 
-## 変数
+下記のようにアクセスできるようになる
+
+```
+module.global_var.cidr_hoge
+```
+
+
+
+### 変数
 
 変数ファイル
 
@@ -88,6 +103,20 @@ resource "aws_instance" "example" {
   instance_type = "t2.micro"
 }
 ```
+
+### 明示的依存
+
+```
+resource "aws_instance" "example" {
+  ami           = "ami-2757f631"
+  instance_type = "t2.micro"
+
+  # Tells Terraform that this EC2 instance must be created only after the
+  # S3 bucket has been created.
+  depends_on = ["aws_s3_bucket.example"]
+}
+```
+
 
 ## link
 
