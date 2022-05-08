@@ -60,6 +60,16 @@ module "global_var" {
 module.global_var.cidr_hoge
 ```
 
+### ローカル変数
+
+https://www.terraform.io/language/values/locals
+
+```
+locals {
+  web_left  = cidrsubnet(module.global_var.cidr_xxx, 8, 1)
+  web_right = cidrsubnet(module.global_var.cidr_xxx, 8, 2)
+```
+
 ### 変数
 
 変数ファイル
