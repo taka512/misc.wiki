@@ -60,8 +60,6 @@ module "global_var" {
 module.global_var.cidr_hoge
 ```
 
-
-
 ### 変数
 
 変数ファイル
@@ -102,6 +100,16 @@ resource "aws_instance" "example" {
   ami           = "${lookup(var.amis, var.region)}"
   instance_type = "t2.micro"
 }
+```
+
+### cidrsubnet
+
+```
+> cidrsubnet("172.31.0.0/16", 8, 0)
+"172.31.0.0/24"
+
+> cidrsubnet("172.31.0.0/16", 8, 1)
+"172.31.1.0/24"
 ```
 
 ### 明示的依存
