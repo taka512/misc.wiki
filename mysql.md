@@ -115,6 +115,7 @@ CREATE TABLE `actual_report` (
 - [SQL](http://www.geocities.jp/mickindex/database/db_optimize.html)
 - [プロファイル](http://www.slideshare.net/yoku0825/mysql-33534542)
 - [空きメモリの見方](http://d.hatena.ne.jp/yohei-a/20151205/1449326703)
+- [MySQL で複合インデックスを作成する際には必ず Explain の key_len を確認すべきという話](https://abicky.net/2022/06/03/055609/)
 
 ## my.cnfの定義例
 
