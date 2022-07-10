@@ -1,6 +1,6 @@
-# MYSQLについてあれこれ
+MYSQLについてあれこれ
 
-# インストール
+## インストール
 
 インストール
 
@@ -32,7 +32,7 @@ systemctl start mariadb
 systemctl enable mariadb.service
 ```
 
-## 初期設定
+### 初期設定
 
 以下のコマンドで不要ユーザ削除など
 
@@ -48,13 +48,13 @@ GRANT ALL PRIVILEGES ON sample.* TO user@localhost IDENTIFIED BY 'pass';
 FLUSH PRIVILEGES;
 ```
 
-# コマンドメモ
+## コマンドメモ
 
 ```
 show indexes in member;
 ```
 
-## dump
+### dump
 
 フルバックアップ
 
@@ -68,7 +68,7 @@ mysqldump -u root -x --all-databases > dump.sql
 mysqldump -u root database [tables] > dump.sql
 ```
 
-## restore
+### restore
 
 フルバックアップの復元
 
@@ -82,7 +82,7 @@ mysql -u root -p < dump.sql
 mysql -u root データベース名 < dump.sql 
 ```
 
-# テーブル定義
+## テーブル定義
 
 - 外部キー
 - 日付の自動更新
@@ -100,33 +100,25 @@ CREATE TABLE `actual_report` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 
 ```
 
-# その他
-
-[MYSQLロック](mysql_lock)
-
-[トランザクション分離レベル](mysql_isolation)
+## リンク
 
 
+### ロック
 
+- [MYSQLロック](mysql_lock)
+- [トランザクション分離レベル](mysql_isolation)
+- [MySQLで発生し得る思わぬデッドロックと対応方法](https://zenn.dev/shuntagami/articles/ea44a20911b817)
 
-# チューニング
+### チューニング
 
-mysqlチューニング  
-http://www.slideshare.net/yoku0825/mysql-31789267
-
-SQL  
-http://www.geocities.jp/mickindex/database/db_optimize.html
-
-プロファイル  
-http://www.slideshare.net/yoku0825/mysql-33534542
-
-空きメモリの見方  
-http://d.hatena.ne.jp/yohei-a/20151205/1449326703
-
-
-
+- [mysqlチューニング](http://www.slideshare.net/yoku0825/mysql-31789267)
+- [SQL](http://www.geocities.jp/mickindex/database/db_optimize.html)
+- [プロファイル](http://www.slideshare.net/yoku0825/mysql-33534542)
+- [空きメモリの見方](http://d.hatena.ne.jp/yohei-a/20151205/1449326703)
 
 ## my.cnfの定義例
+
+<details>
 
 ```
 # このファイルは MySQL 5.6を基準として作られてあります。
@@ -690,3 +682,7 @@ socket  = /usr/local/mysql/current/tmp/mysql.sock
 port = 3306
 
 ```
+
+</details>
+
+
