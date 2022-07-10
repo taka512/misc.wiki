@@ -1,3 +1,5 @@
+githubについてあれこれ
+
 ## initial
 
 ### 鍵作る
@@ -32,10 +34,12 @@ git reset --soft HEAD@{X}
 ```
 
 
-# git-split-diffs
+## link
 
-https://github.com/banga/git-split-diffs
+- [git-split-diffs](https://github.com/banga/git-split-diffs)
+- [Pull Request Labeler](https://dev.classmethod.jp/articles/github-actions-pull-request-labeler/)
+- [Automatically generated release notes](https://www.mizdra.net/entry/2022/07/08/181825)
 
-# 開発フロー
+## 開発フロー
 
 - [Git-flow とデプロイ](https://bufferings.hatenablog.com/entry/2022/04/08/011145)
