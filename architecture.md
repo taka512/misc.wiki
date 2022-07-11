@@ -10,6 +10,7 @@
   - [10分でわかる設計のツボ 「高凝集/低結合」](https://www.youtube.com/watch?v=hX9kCwdR8dc&list=PLXMIJq1G-_66F9woQpidJfe4HHCFxdXaA&index=2)
   - [10分でわかるドメインモデルをコードに落とす方法](https://www.youtube.com/watch?v=Upeg6cNOirc&list=PLXMIJq1G-_66F9woQpidJfe4HHCFxdXaA&index=3)
   - [集約とは何か](https://www.youtube.com/watch?v=Hn4EAXYBl8c&list=PLXMIJq1G-_66F9woQpidJfe4HHCFxdXaA&index=4)
+  - [クリーンアーキテクチャはおすすめしません](https://www.youtube.com/watch?v=80NeuPXs2J0&list=PLXMIJq1G-_66F9woQpidJfe4HHCFxdXaA&index=5)
 
 # アークテクチャ
 
