@@ -30,12 +30,22 @@ terraform.tfstate
 
 # 記法
 
-## グローバル変数
+## output
+
+- https://www.terraform.io/language/values/outputs
+- outputとは
+  - https://qiita.com/kyntk/items/2cdd38c2438ac257ac4e
+  - 子モジュールの属性を親モジュールに公開できる
+  - terraform applyを実行後に出力される
+  - terraform_remote_stateを使うことで他の構成からアクセスできる
+
+
+### グローバル変数
 
 https://troylindsayblog.wordpress.com/2018/04/12/one-way-to-implement-global-variables-in-terraform/
 
 ```
-tf_moduleとして定義
+outputを定義
 // config/hoge.tf
 output "cidr_hoge" {
   value = "10.10.0.0/16"
@@ -123,6 +133,25 @@ resource "aws_instance" "example" {
 ```
 
 ## 制御構文
+
+### for_each
+
+- 繰り返し定義の記述を簡略化できる
+- https://www.terraform.io/language/meta-arguments/for_each
+
+```
+resource "aws_iam_user" "the-accounts" {
+  for_each = toset( ["Todd", "James", "Alice", "Dottie"] )
+  name     = each.key
+}
+
+module "bucket" {
+  for_each = toset(["assets", "media"])
+  source   = "./publish_bucket"
+  name     = "${each.key}_bucket"
+}
+```
+
 
 ## cidrsubnet
 
