@@ -1,15 +1,9 @@
-# terraform
+terraformとはGCP,AWSなどのクラウドサービスの構成管理ツール
 
-GCP,AWSなどのクラウドの構成管理ツール
+# マニュアル
 
-## マニュアル
-
-コマンドオプション　　
-
-https://www.terraform.io/docs/commands/index.html
-
-AWS関係のリソース  
-https://www.terraform.io/docs/providers/aws/index.html
+- [コマンドオプション](https://www.terraform.io/docs/commands/index.html)
+- [AWS関係のリソース](https://www.terraform.io/docs/providers/aws/index.html)
 
 ## コマンド
 
@@ -34,7 +28,7 @@ terraform destroy
 
 terraform.tfstate
 
-## 記述方法
+## 記法
 
 ### グローバル変数
 
@@ -52,11 +46,8 @@ variables.tf に定義すると
 module "global_var" {
   source = "../config"
 }
-```
 
 下記のようにアクセスできるようになる
-
-```
 module.global_var.cidr_hoge
 ```
 
@@ -68,12 +59,25 @@ https://www.terraform.io/language/values/locals
 locals {
   pub_left  = cidrsubnet(module.global_var.cidr_xxx, 8, 1)
   pub_right = cidrsubnet(module.global_var.cidr_xxx, 8, 2)
-```
 
 以下のようにアクセスできる
+local.pub_right
+```
+
+### 外部リソース
+
+https://www.terraform.io/language/data-sources
 
 ```
-local.pub_right
+外部リソースを定義
+data "aws_ami" "web" {
+・・・
+}
+以下のようにで「ata.aws_ami.xxx」でアクセスできるようになる
+resource "aws_instance" "web" {
+  ami           = data.aws_ami.web.id
+  instance_type = "t1.micro"
+}
 ```
 
 ### 変数
