@@ -5,7 +5,7 @@ terraformとはGCP,AWSなどのクラウドサービスの構成管理ツール
 - [コマンドオプション](https://www.terraform.io/docs/commands/index.html)
 - [AWS関係のリソース](https://www.terraform.io/docs/providers/aws/index.html)
 
-## コマンド
+# コマンド
 
 ```
 初期化
@@ -28,9 +28,9 @@ terraform destroy
 
 terraform.tfstate
 
-## 記法
+# 記法
 
-### グローバル変数
+## グローバル変数
 
 https://troylindsayblog.wordpress.com/2018/04/12/one-way-to-implement-global-variables-in-terraform/
 
@@ -51,7 +51,7 @@ module "global_var" {
 module.global_var.cidr_hoge
 ```
 
-### ローカル変数
+## ローカル変数
 
 https://www.terraform.io/language/values/locals
 
@@ -64,7 +64,7 @@ locals {
 local.pub_right
 ```
 
-### 外部リソース
+## 外部リソース
 
 https://www.terraform.io/language/data-sources
 
@@ -80,7 +80,7 @@ resource "aws_instance" "web" {
 }
 ```
 
-### 変数
+## 変数
 
 変数ファイル
 
@@ -122,7 +122,9 @@ resource "aws_instance" "example" {
 }
 ```
 
-### cidrsubnet
+## 制御構文
+
+## cidrsubnet
 
 ```
 > cidrsubnet("172.31.0.0/16", 8, 0)
@@ -132,7 +134,7 @@ resource "aws_instance" "example" {
 "172.31.1.0/24"
 ```
 
-### 明示的依存
+## 明示的依存
 
 ```
 resource "aws_instance" "example" {
@@ -146,7 +148,7 @@ resource "aws_instance" "example" {
 ```
 
 
-## link
+# link
 
 - [Terraform Course - Automate your AWS cloud infrastructure](https://www.youtube.com/watch?v=SLB_c_ayRMo)
 - [公式ドキュメント](https://www.terraform.io/language)
