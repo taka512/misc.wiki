@@ -24,9 +24,20 @@ terraform show
 terraform destroy
 ```
 
-状態管理用ファイル
+# 状態管理用ファイル
 
-terraform.tfstate
+- 何もしないとローカルに適用状態を管理するファイルが出力される
+  - terraform.tfstate
+- S3に置くように設定可能
+
+```
+terraform {
+  required_version = ">= 1.1.3"
+
+  backend "s3" {
+  }
+}
+```
 
 # 記法
 
@@ -42,7 +53,8 @@ terraform.tfstate
 
 ### グローバル変数
 
-https://troylindsayblog.wordpress.com/2018/04/12/one-way-to-implement-global-variables-in-terraform/
+- https://troylindsayblog.wordpress.com/2018/04/12/one-way-to-implement-global-variables-in-terraform/
+- outputを利用してグローバル設定的な事を定義可能
 
 ```
 outputを定義
@@ -61,9 +73,10 @@ module "global_var" {
 module.global_var.cidr_hoge
 ```
 
-## ローカル変数
+## locals
 
-https://www.terraform.io/language/values/locals
+- https://www.terraform.io/language/values/locals
+- ローカル変数
 
 ```
 locals {
@@ -74,25 +87,11 @@ locals {
 local.pub_right
 ```
 
-## 外部リソース
+## variable
 
-https://www.terraform.io/language/data-sources
-
-```
-外部リソースを定義
-data "aws_ami" "web" {
-・・・
-}
-以下のようにで「ata.aws_ami.xxx」でアクセスできるようになる
-resource "aws_instance" "web" {
-  ami           = data.aws_ami.web.id
-  instance_type = "t1.micro"
-}
-```
-
-## 変数
-
-変数ファイル
+- https://www.terraform.io/language/values/variables
+- 変数
+- ファイル
 
 terraform.tfvars
 
@@ -132,12 +131,10 @@ resource "aws_instance" "example" {
 }
 ```
 
-## 制御構文
+## for_each
 
-### for_each
-
-- 繰り返し定義の記述を簡略化できる
 - https://www.terraform.io/language/meta-arguments/for_each
+- 繰り返し定義の記述を簡略化できる
 
 ```
 resource "aws_iam_user" "the-accounts" {
@@ -152,6 +149,22 @@ module "bucket" {
 }
 ```
 
+## data
+
+- https://www.terraform.io/language/data-sources
+- 外部リソースを定義
+
+```
+外部リソースを定義
+data "aws_ami" "web" {
+・・・
+}
+以下のようにで「ata.aws_ami.xxx」でアクセスできるようになる
+resource "aws_instance" "web" {
+  ami           = data.aws_ami.web.id
+  instance_type = "t1.micro"
+}
+```
 
 ## cidrsubnet
 
