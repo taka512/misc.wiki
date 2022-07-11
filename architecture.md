@@ -5,6 +5,8 @@
 - [これならできる！ドメイン駆動設計に役立つイベントストーミング](https://qiita.com/tsukmr/items/91f5be9ba1004c19ec26)
 - [エリック・エヴァンスのドメイン駆動設計100日まとめ](https://drive.google.com/file/d/1MUpGJRCaU19-Ex9PQjwzENF7XHiHNChV/view)
 - [Clean Architectureにおいてバリデーションはどこでやるべきか](https://ikenox.info/blog/validation-in-clean-arch/)
+- 動画
+  - [10分でわかるドメインモデリング](https://www.youtube.com/watch?v=HgtCKlOzRiQ&list=PLXMIJq1G-_66F9woQpidJfe4HHCFxdXaA&index=3)
 
 # アークテクチャ
 
