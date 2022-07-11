@@ -11,6 +11,7 @@
   - [10分でわかるドメインモデルをコードに落とす方法](https://www.youtube.com/watch?v=Upeg6cNOirc&list=PLXMIJq1G-_66F9woQpidJfe4HHCFxdXaA&index=3)
   - [集約とは何か](https://www.youtube.com/watch?v=Hn4EAXYBl8c&list=PLXMIJq1G-_66F9woQpidJfe4HHCFxdXaA&index=4)
   - [クリーンアーキテクチャはおすすめしません](https://www.youtube.com/watch?v=80NeuPXs2J0&list=PLXMIJq1G-_66F9woQpidJfe4HHCFxdXaA&index=5)
+  - [ドメイン駆動設計（DDD）入門](https://www.youtube.com/watch?v=4HbkaAogorA)
 
 # アークテクチャ
 
