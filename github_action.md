@@ -1,11 +1,24 @@
+GitHub actionについてあれこれ
 
+## 基本
+
+- Step
+  - 違うシェルで実行するとおかしくなるものについては1つのStepにまとめる一択
+  - ↑のような事情がないならば、見やすさ読みやすさを考えて区切っていけばOK
+- Job
+  - 違うマシン上で動かすことができないStepは1つのJob上にまとめる一択
+  - ↑のような事情がないならば、Workflow自体がFAILしたときにどこからre-runさせるのが良いか？というのをもとにJobを分割する
+- Workflow
+  - 分けたいなと思ったときは分けるのが正解
+  - 同一トリガで発火するWorkflowの間に実行順序を付けたいという場合にも、Reusable Workflowを利用してリファクタすれば別Workflowのままにすることができるので、無理やりWorkflowを結合しなくてもOK
+  - StepとJobに複雑な条件分岐を入れるくらいなら、そもそもWorkflow自体を分けてしまうのが得策
 
 ## link
 
 ### 基礎
 
+- [Quickstart for GitHub Actions](https://docs.github.com/ja/actions/quickstart)
 - [入門 GitHub Actions](https://tech.medpeer.co.jp/entry/2021/06/24/100000)
-
 
 ### 方法
 
