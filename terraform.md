@@ -28,13 +28,12 @@ terraform destroy
 
 - 何もしないとローカルに適用状態を管理するファイルが出力される
   - terraform.tfstate
-- S3に置くように設定可能
+- S3に置くように設定する事は可能
 
 ```
 terraform {
-  required_version = ">= 1.1.3"
-
   backend "s3" {
+・・・
   }
 }
 ```
@@ -49,7 +48,6 @@ terraform {
   - 子モジュールの属性を親モジュールに公開できる
   - terraform applyを実行後に出力される
   - terraform_remote_stateを使うことで他の構成からアクセスできる
-
 
 ### グローバル変数
 
@@ -76,8 +74,8 @@ module.global_var.cidr_hoge
 ## locals
 
 - マニュアル: https://www.terraform.io/language/values/locals
-- 特徴:  https://qiita.com/hajimeni/items/4afcac38e4f275edb852
-  - スコープがモジュール内に閉じた変数。
+- 特徴: https://qiita.com/hajimeni/items/4afcac38e4f275edb852
+  - スコープがモジュール内に閉じた変数
   - 他のLocal　Valueを参照してあたらしいLocal Valueを定義できる。
   - 関数や式展開を利用できる。
   - 外部から値を設定・上書きできない。
