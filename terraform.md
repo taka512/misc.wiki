@@ -93,18 +93,13 @@ local.pub_right
 
 - マニュアル: https://www.terraform.io/language/values/variables
 - 特徴
-  - Local Valueがまだなかった時、内部の変数と外から注入される引数としての両方が責務だった。 が、内部の変数はLocal Valueを使うようになった。
-  - Input Variableはその名の通り、入力用の変数として内部で利用しないことを公式でも推奨している。
   - Input Variableは実行時にファイル・環境変数・オプション・対話的入力など、様々な注入方法を利用して- 外部から値を設定・上書きできる。
-  - Terraform CloudだとVariableごとにWorkspaceに値を設定していく必要がある。
 - 課題
   - 他のVariableを参照して新しいVariableを定義できない。
   - 関数を利用できない。
-  - モジュールではなくワークスペースの作成に利用する場合、渡された値により作成されるリソースが変わるため、思った通りの値にならない。
-
-terraform.tfvars
 
 ```
+「.tfvars」などで外部から値を指定
 $ terraform apply \
   -var-file="secret.tfvars" \
   -var-file="production.tfvars"
@@ -163,6 +158,15 @@ module "bucket" {
 - マップを定義
 ```
 tomap({"a" = 1, "b" = 2})
+```
+
+## merge
+
+- https://www.terraform.io/language/functions/merge
+- mapをマージ
+
+```
+merge({a="b"}, {a=[1,2], c="z"}, {d=3})
 ```
 
 ## data
