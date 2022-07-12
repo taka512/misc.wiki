@@ -113,12 +113,11 @@ $ terraform apply \
 リスト
 
 ```
-# implicitly by using brackets [...]
-variable "cidrs" { default = [] }
-
-# explicitly
-variable "cidrs" { type = "list" }
-You can specify lists in a terraform.tfvars file:
+variable "cidrs" {
+  description = "cider"
+  type    = list(string)
+  default = []
+}
 
 cidrs = [ "10.0.0.0/16", "10.1.0.0/16" ]
 ```
@@ -156,6 +155,14 @@ module "bucket" {
   source   = "./publish_bucket"
   name     = "${each.key}_bucket"
 }
+```
+
+## tomap
+
+- https://www.terraform.io/language/functions/tomap#tomap-function
+- マップを定義
+```
+tomap({"a" = 1, "b" = 2})
 ```
 
 ## data
