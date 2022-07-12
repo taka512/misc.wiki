@@ -75,8 +75,12 @@ module.global_var.cidr_hoge
 
 ## locals
 
-- https://www.terraform.io/language/values/locals
-- ローカル変数
+- マニュアル: https://www.terraform.io/language/values/locals
+- 特徴:  https://qiita.com/hajimeni/items/4afcac38e4f275edb852
+  - スコープがモジュール内に閉じた変数。
+  - 他のLocal　Valueを参照してあたらしいLocal Valueを定義できる。
+  - 関数や式展開を利用できる。
+  - 外部から値を設定・上書きできない。
 
 ```
 locals {
@@ -89,9 +93,16 @@ local.pub_right
 
 ## variable
 
-- https://www.terraform.io/language/values/variables
-- 変数
-- ファイル
+- マニュアル: https://www.terraform.io/language/values/variables
+- 特徴
+  - Local Valueがまだなかった時、内部の変数と外から注入される引数としての両方が責務だった。 が、内部の変数はLocal Valueを使うようになった。
+  - Input Variableはその名の通り、入力用の変数として内部で利用しないことを公式でも推奨している。
+  - Input Variableは実行時にファイル・環境変数・オプション・対話的入力など、様々な注入方法を利用して- 外部から値を設定・上書きできる。
+  - Terraform CloudだとVariableごとにWorkspaceに値を設定していく必要がある。
+- 課題
+  - 他のVariableを参照して新しいVariableを定義できない。
+  - 関数を利用できない。
+  - モジュールではなくワークスペースの作成に利用する場合、渡された値により作成されるリソースが変わるため、思った通りの値にならない。
 
 terraform.tfvars
 
