@@ -14,6 +14,30 @@ GitHub actionについてあれこれ
   - 同一トリガで発火するWorkflowの間に実行順序を付けたいという場合にも、Reusable Workflowを利用してリファクタすれば別Workflowのままにすることができるので、無理やりWorkflowを結合しなくてもOK
   - StepとJobに複雑な条件分岐を入れるくらいなら、そもそもWorkflow自体を分けてしまうのが得策
 
+
+### on
+
+タグがプッシュされた場合
+
+```
+on:
+  push:
+    tags:
+      - v*
+```
+
+masterブランチでPR作られたり、pushされた場合
+
+```
+on:
+  # Triggers the workflow on push or pull request events but only for the master branch
+  push:
+    branches: [ master ]
+  pull_request:
+    branches: [ master ]
+```
+
+
 ## link
 
 ### 基礎
