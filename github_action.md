@@ -39,6 +39,21 @@ on:
     branches: [ master ]
 ```
 
+### composer
+
+https://github.com/php-actions/composer
+
+```
+    steps:
+      - name: Cache Composer dependencies
+        uses: actions/cache@v2
+        with:
+          path: /tmp/composer-cache
+          key: ${{ runner.os }}-${{ hashFiles('**/composer.lock') }}
+      
+      - uses: php-actions/composer@v6
+```
+
 
 ## link
 
