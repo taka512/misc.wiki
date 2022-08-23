@@ -33,3 +33,9 @@
    */
    */
 ```
+
+```
+/**
+ * @property \Illuminate\Database\Eloquent\Collection<Book> $books
+ */
+```
