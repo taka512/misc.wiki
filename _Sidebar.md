@@ -30,6 +30,7 @@
 
 ### other
 
+- [win](win)
 - [mac](mac)
   - [jqコマンド](jq)
   - [vsc](vsc)
