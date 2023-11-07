@@ -8,11 +8,9 @@ https://phpstan.org/user-guide/rule-levels
 
 vendor/bin/phpstan analyse -l 6 src tests
 
-
-
 ### レベルについて
 
-0〜9の１０段階のチェックレベルがある
+0〜9の１０段階のチェックレベルが存在
 
 | レベル | 説明 |
 | --- | --- |
