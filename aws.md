@@ -23,7 +23,6 @@ https://dev.classmethod.jp/articles/tail-cloudwatch-logs-group/
 
 - iamの設定
 - route53の設定
-
-
 - [コードで学ぶAWS入門](https://tomomano.github.io/learn-aws-by-coding/)
 - [AWS のアーキテクチャ図サンプル](https://aws.amazon.com/jp/builders-flash/202204/way-to-draw-architecture/?awsf.filter-name=*all)
+- [業務でAWSを利用する時に知っておくべきポイント10選](https://qiita.com/mczki/items/4a423c7a4fac8bbde554)
