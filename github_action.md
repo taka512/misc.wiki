@@ -133,5 +133,6 @@ jobs:
 
 ### その他
 
+- [社内用GitHub Actionsのセキュリティガイドライン](https://engineering.mercari.com/blog/entry/20230609-github-actions-guideline/)
 - [GitHub ActionsでAWSの永続的なクレデンシャルを渡すことなくIAM Roleが利用できるようになったようです](https://dev.classmethod.jp/articles/github-actions-without-permanent-credential/)
 - [共同開発を始めるときに便利な 5 つの GitHub Actions](https://zenn.dev/matken/articles/5-github-actions-for-running-start)
