@@ -30,3 +30,4 @@ https://dev.classmethod.jp/articles/tail-cloudwatch-logs-group/
 ## awsログ
 
 - [AWS ログ管理のベースライン](https://mazyu36.hatenablog.com/entry/2023/03/17/184805)
+- [AWSにおけるアプリケーションのログ記録のベストプラクティス](https://qiita.com/hasmukhrathod_nttdintellilink/items/f05529cd7e6ad5a50a06)
