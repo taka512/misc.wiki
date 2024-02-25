@@ -29,4 +29,4 @@ https://dev.classmethod.jp/articles/tail-cloudwatch-logs-group/
 
 ## awsログ
 
-- [AWS ログ管理のベースライン](https://mazyu36.hatenablog.com/entry/2023/03/17/184805)](https://mazyu36.hatenablog.com/entry/2023/03/17/184805)
+- [AWS ログ管理のベースライン](https://mazyu36.hatenablog.com/entry/2023/03/17/184805)
