@@ -26,3 +26,7 @@ https://dev.classmethod.jp/articles/tail-cloudwatch-logs-group/
 - [コードで学ぶAWS入門](https://tomomano.github.io/learn-aws-by-coding/)
 - [AWS のアーキテクチャ図サンプル](https://aws.amazon.com/jp/builders-flash/202204/way-to-draw-architecture/?awsf.filter-name=*all)
 - [業務でAWSを利用する時に知っておくべきポイント10選](https://qiita.com/mczki/items/4a423c7a4fac8bbde554)
+
+## awsログ
+
+- [[AWS ログ管理のベースライン](https://mazyu36.hatenablog.com/entry/2023/03/17/184805)](https://mazyu36.hatenablog.com/entry/2023/03/17/184805)
