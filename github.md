@@ -5,7 +5,7 @@ githubについてあれこれ
 ### 鍵作る
 
 ```
-ssh-keygen -t rsa
+ssh-keygen -t ed25519 -C "xxxx@gmail.com"
 ```
 
 ### githubに鍵の登録
