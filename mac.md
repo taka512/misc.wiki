@@ -64,7 +64,7 @@ $ brew install mysql-client
 ```
 $ brew install anyenv
 $ anyenv init
-「.zshrc」のPATHに「eval "$(anyenv init -)"」を追加
+「.zshrc」に「eval "$(anyenv init -)"」とPATHに「$HOME/.anyenv/bin」を追加
 $ anyenv install --init
 $ anyenv install nodenv
 $ nodenv install -l
