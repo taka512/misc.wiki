@@ -2,11 +2,13 @@ macの細々としたtipsや設定のめも
 
 ## 初期設定
 
+HPに行ってブラウザからダウンロードしてインストール
+
 - chromeインストール
 - dockerインストール
 - dropboxインストール
-- terminalの設定
 - slackのインストール
+- terminalの設定
 
 ### zshrcの設定
 
@@ -30,7 +32,7 @@ brew install ag
 
 ### jqインストール
 
-初期設定は[こちら](https://github.com/taka512/memo/wiki/jq#initial)
+初期設定は[ここ参照](https://github.com/taka512/memo/wiki/jq#initial)
 
 ### ghコマンドインストール
 
@@ -46,17 +48,17 @@ brew install nkf
 
 ### tmux
 
-初期設定は[こちら](https://github.com/taka512/memo/wiki/tmux#initial)
+初期設定は[ここ参照](https://github.com/taka512/memo/wiki/tmux#initial)
 
 ### vim
 
-初期設定は[こちら](https://github.com/taka512/memo/wiki/vim#initial)
+初期設定は[ここ参照](https://github.com/taka512/memo/wiki/vim#initial)
 
 ### mysql-clientインストール
 
 ```
 $ brew install mysql-client
-「.zshrc」のPATHに「/usr/local/opt/mysql-client/bin」を追加
+「.zshrc」のPATHに「/opt/homebrew/opt/mysql-client/bin」を追加
 ```
 
 ### nodejsのインストール
@@ -75,16 +77,16 @@ $ nodenv global {バージョン番号}
 ### VisualStudioCodeのインストール&設定
 
 - ダウンロードしたzipを解凍して「アプリケーション」フォルダに移動
-- 初期設定は[こちら](https://github.com/taka512/memo/wiki/vsc#initial)を参照
+- 初期設定は[ここ参照](https://github.com/taka512/memo/wiki/vsc#initial)を参照
 
 ### githubの初期設定
 
-- 初期設定は[こちら](https://github.com/taka512/memo/wiki/github#initial)
+- 初期設定は[ここ参照](https://github.com/taka512/memo/wiki/github#initial)
 - ssh鍵作る
 
 ### aws初期設定
 
-- 初期設定は[こちら](https://github.com/taka512/memo/wiki/aws#initial)
+- 初期設定は[ここ参照](https://github.com/taka512/memo/wiki/aws#initial)
 
 ## 操作
 
