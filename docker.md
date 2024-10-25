@@ -3,6 +3,23 @@
 - [docker/command](docker-command)
 - [docker/config](docker-config)
 
+### Docker Buildチェック
+
+Dockerfileに問題がないか事前チェックする機能
+
+[マニュアル](https://www.docker.com/ja-jp/blog/introducing-docker-build-checks/)
+
+docker buildを走らせずにチェックする場合
+
+```
+docker build . --check
+```
+
+### Docker Debug
+
+[マニュアル](https://docs.docker.com/reference/cli/docker/debug/)
+
+
 ## link
 
 - 基本
