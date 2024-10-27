@@ -1,7 +1,7 @@
-## document
+## basic
 
-- [docker/command](docker-command)
-- [docker/config](docker-config)
+[dockerのコマンド](docker-command)
+[dockerの設定](docker-config)
 
 ### Docker Buildチェック
 
@@ -14,11 +14,6 @@ docker buildを走らせずにチェックする場合
 ```
 docker build . --check
 ```
-
-### Docker Debug
-
-[マニュアル](https://docs.docker.com/reference/cli/docker/debug/)
-
 
 ## link
 
@@ -44,3 +39,4 @@ docker build . --check
   - [M1 mac上のDockerコンテナ内でChromiumを動かそうとしてやったこと＆やろうとしてること](https://blog.savanna.io/entry/2021/12/06/182102)
   - [M1 Mac で Docker を動かすための知識とノウハウ](https://zenn.dev/suzuki_hoge/books/2021-12-m1-docker-5ac3fe0b1c05de/viewer)
   - [hadolint](https://github.com/hadolint/hadolint)
+  - [Docker Debugマニュアル](https://docs.docker.com/reference/cli/docker/debug/)
