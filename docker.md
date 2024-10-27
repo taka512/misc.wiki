@@ -22,6 +22,7 @@ docker build . --check
   - [docker handboox](https://shimo5.me/post/2020-09-07/)
   - [入門docker](https://y-ohgi.com/introduction-docker/)
   - [Dockerfile のベスト・プラクティス](http://docs.docker.jp/v19.03/develop/develop-images/dockerfile_best-practices.html)
+  - [2024年版のDockerfileの考え方＆書き方](https://future-architect.github.io/articles/20240726a/)
   - [Terraform Course - Automate your AWS cloud infrastructure](https://www.youtube.com/watch?v=SLB_c_ayRMo&t=10s)
 - パフォーマンス
   - [Dockerに関するキャッシュたち](https://zenn.dev/masibw/articles/57a47a7381b9b3)
