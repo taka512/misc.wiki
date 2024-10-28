@@ -3,17 +3,19 @@
 [dockerのコマンド](docker-command)
 [dockerの設定](docker-config)
 
-### Docker Buildチェック
+### Docker build check
 
-Dockerfileに問題がないか事前チェックする機能
-
-[マニュアル](https://www.docker.com/ja-jp/blog/introducing-docker-build-checks/)
+Dockerfileに問題がないか事前チェックする機能 [マニュアル](https://www.docker.com/ja-jp/blog/introducing-docker-build-checks/)
 
 docker buildを走らせずにチェックする場合
 
 ```
 docker build . --check
 ```
+
+### docker scout quickview 
+
+docker imageに脆弱性がないか確認する機能 [マニュアル](https://docs.docker.com/reference/cli/docker/scout/quickview/)
 
 ## link
 
