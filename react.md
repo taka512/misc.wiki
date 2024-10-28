@@ -2,6 +2,7 @@
 
 ## 入門
 
+- [Quick Start(公式)](https://ja.react.dev/learn)
 - [React 研修 (2024)](https://speakerdeck.com/recruitengineers/react-yan-xiu-2024)
 
 ## 書き方
