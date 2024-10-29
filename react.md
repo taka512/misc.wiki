@@ -2,6 +2,8 @@
 
 ## 入門
 
+- [Create React app](https://create-react-app.dev/)
+- [Story Book](https://storybook.js.org/tutorials/)
 - [Quick Start(公式)](https://ja.react.dev/learn)
 - [React 研修 (2024)](https://speakerdeck.com/recruitengineers/react-yan-xiu-2024)
 
