@@ -84,7 +84,6 @@ $ nodenv global {バージョン番号}
 ### githubの初期設定
 
 - 初期設定は[ここ参照](https://github.com/taka512/memo/wiki/github#initial)
-- ssh鍵作る
 
 ### aws初期設定
 
