@@ -2,6 +2,7 @@
 
 ## initial
 
+- AdministratorAccessのポリシーを持ったアカウントを作成
 - awsの鍵を発行
 
 ## aws cli
