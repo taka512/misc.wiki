@@ -9,6 +9,7 @@ HPに行ってブラウザからダウンロードしてインストール
 - dropboxインストール
 - slackのインストール
 - terminalの設定
+- copilot(アプリストア)
 
 ### zshrcの設定
 
