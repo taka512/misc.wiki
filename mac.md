@@ -38,6 +38,7 @@ brew install ag
 
 ```
 brew install gh
+gh auth login
 ```
 
 ### nkfインストール
