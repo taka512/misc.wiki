@@ -7,9 +7,9 @@ HPに行ってブラウザからダウンロードしてインストール
 - chromeインストール
 - dockerインストール
 - dropboxインストール
-- slackのインストール
+- slack(アプリストア)のインストール
 - terminalの設定
-- copilot(アプリストア)
+- copilot(アプリストア)のインストール
 
 ### zshrcの設定
 
