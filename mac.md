@@ -109,3 +109,7 @@ $ nodenv global {バージョン番号}
 5. Giftedでgifに変換
 
 https://itunes.apple.com/jp/app/gifted/id771955779?mt=12
+
+**copilot起動**
+
+option + space
