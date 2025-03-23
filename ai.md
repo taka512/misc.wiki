@@ -1,10 +1,24 @@
-## Cline + GitHub Copilot
+### Cline + GitHub Copilot
 
 vscにClineとGitHub Copilotの拡張をインストール
 
 ### Cline + Claude
 
 ### Obsidian + Cursor
+
+## ai活用
+
+AI活用
+  - 議事録
+    - 要約
+  - 運用を楽にしたい
+    - データ加工
+  - 学習をさせたい
+    - Fine Tuning
+  - チャットボット  
+  - プログラミング
+    - チェック
+    - 生成
 
 ## ai memo
 
