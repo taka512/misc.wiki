@@ -1,9 +1,10 @@
-# Cline + GitHub Copilot
+## Cline + GitHub Copilot
 
 vscにClineとGitHub Copilotの拡張をインストール
 
-# Cline + Claude
+### Cline + Claude
 
+### Obsidian + Cursor
 
 ## ai memo
 
