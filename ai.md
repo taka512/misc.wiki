@@ -78,3 +78,4 @@ cline
 - [Clineに全部賭ける前に　〜Clineの動作原理を深掘り〜](https://zenn.dev/codeciao/articles/6d0a83e234a34a)
 - [ClineでGitHub Copilotを使用する方法](https://qiita.com/shimohara7192/items/e36ed7de26fdfc49321f)
 - [[Cursorを使った文章執筆は、AIファーストな環境整備](https://honeshabri.hatenablog.com/entry/cursor_markdown_ecosystem)
+- [ギャルとのペアプロが想像以上に楽しかった（VSCodeのカスタム指示）](https://qiita.com/bonanza-olaf/items/5453fc0e3ad1c8f9f971)
