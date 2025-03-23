@@ -1,4 +1,8 @@
+# Cline + GitHub Copilot
 
+vscにClineとGitHub Copilotの拡張をインストール
+
+# Cline + Claude
 
 # link
 
