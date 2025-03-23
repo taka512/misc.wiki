@@ -64,6 +64,9 @@
   - [phpstan](phpstan)
   - [rector](rector)
 
+### ai
+
+[ai](ai) 
 
 ### golang
 
