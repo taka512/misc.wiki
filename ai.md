@@ -6,6 +6,8 @@ vscにClineとGitHub Copilotの拡張をインストール
 
 ### Obsidian + Cursor
 
+CursorはvscのforkでvscにAI対応を組み込んだもの
+
 ## ai活用
 
 AI活用
