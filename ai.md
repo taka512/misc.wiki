@@ -81,3 +81,4 @@ cline
 - [ClineでGitHub Copilotを使用する方法](https://qiita.com/shimohara7192/items/e36ed7de26fdfc49321f)
 - [[Cursorを使った文章執筆は、AIファーストな環境整備](https://honeshabri.hatenablog.com/entry/cursor_markdown_ecosystem)
 - [ギャルとのペアプロが想像以上に楽しかった（VSCodeのカスタム指示）](https://qiita.com/bonanza-olaf/items/5453fc0e3ad1c8f9f971)
+- [Generative AI時代のチャットボット構築が分かる本(ChatGPT + miibo)](https://zenn.dev/makunugi/books/0da7ebac388e01)
