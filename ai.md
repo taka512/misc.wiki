@@ -18,6 +18,8 @@ CursorはvscのforkでvscにAI対応を組み込んだもの
 - 学習をさせたい
   - Fine Tuning
 - チャットボット  
+- テスト
+  - 自動テスト
 - プログラミング
   - チェック
   - 生成
@@ -57,6 +59,8 @@ CursorはvscのforkでvscにAI対応を組み込んだもの
   - deep research
   - Glarity
   - NotebookLM
+- スクレイピング
+  - Playwright MCP
 - 図を作成
 
 
