@@ -95,3 +95,4 @@ cline
 - [Cursorが市場を席巻している理由をちょっと考えてみる](https://qiita.com/morry_48/items/6478a60eaa8e12b07ce3)
 - [ギャルとのペアプロが想像以上に楽しかった（VSCodeのカスタム指示）](https://qiita.com/bonanza-olaf/items/5453fc0e3ad1c8f9f971)
 - [Generative AI時代のチャットボット構築が分かる本(ChatGPT + miibo)](https://zenn.dev/makunugi/books/0da7ebac388e01)
+- [Cursor / Clineを使う上でもっとも重要なことの一つ: コンテキストウインドウについて](https://zenn.dev/tesla/articles/ade9883b2f62c9)
