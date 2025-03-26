@@ -18,11 +18,13 @@ CursorはvscのforkでvscにAI対応を組み込んだもの
 - 議事録/文章
   - 要約/整形/翻訳
 - 運用を楽にしたい
+  - 情報の取り扱い
   - データ加工
   - 依頼チャットボット
     - slack api
   - 社内文章を学習をさせたい
     - Fine Tuning
+    - notebook lm
 - テスト
   - 自動テスト
     - Playwright MCP
