@@ -22,6 +22,7 @@ CursorはvscのforkでvscにAI対応を組み込んだもの
     - Fine Tuning
 - テスト
   - 自動テスト
+    - Playwright MCP
 
 
 ## ai memo
