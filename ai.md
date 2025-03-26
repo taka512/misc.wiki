@@ -2,7 +2,7 @@
 
 vscにClineとGitHub Copilotの拡張をインストール
 
-### Cline + Claude
+### Cline + Claude(クラウド）
 
 ### Obsidian + Cursor
 
