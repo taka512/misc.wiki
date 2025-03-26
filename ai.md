@@ -8,6 +8,8 @@ vscにClineとGitHub Copilotの拡張をインストール
 
 CursorはvscのforkでvscにAI対応を組み込んだもの
 
+### Claude code
+
 ## ai活用
 
 - プログラミング
