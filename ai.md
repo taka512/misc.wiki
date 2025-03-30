@@ -19,6 +19,7 @@ CursorはvscのforkでvscにAI対応を組み込んだもの
     - PR-agent
 - 議事録/文章
   - 要約/整形/翻訳
+    - GoogleNotebookLM
 - 運用を楽にしたい
   - 情報の取り扱い
   - データ加工
@@ -26,7 +27,7 @@ CursorはvscのforkでvscにAI対応を組み込んだもの
     - slack api
   - 社内文章を学習をさせたい
     - Fine Tuning
-    - notebook lm
+    - GoogleNotebookLM
 - テスト
   - 自動テスト
     - Playwright MCP
