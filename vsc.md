@@ -48,6 +48,8 @@ https://vscode.github.com/
   * Command + S
 * 一括置換
   * shift + command + L
+* command pallet
+  * ↑ + command + p
 
 
 https://karaage.hatenadiary.jp/entry/2020/07/17/073000
