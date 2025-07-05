@@ -36,7 +36,6 @@
   - [vim](vim)
   - [tmux](tmux)
 - [makefile](makefile)
-- [phpstorm](phpstorm)
 - [マイクロサービス](micro-service)
 - [github](github)
 - [github action](github_action)
