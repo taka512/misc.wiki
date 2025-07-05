@@ -65,7 +65,8 @@
 
 ### ai
 
-[ai](ai) 
+- [ai](ai) 
+  - [gemini](gemini)
 
 ### golang
 
