@@ -66,7 +66,6 @@
 ### ai
 
 - [ai](ai) 
-  - [gemini](gemini)
   - [github-copilot](github-copilot)
   - [cline](cline)
 
