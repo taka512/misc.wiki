@@ -48,6 +48,12 @@ gh auth login
 brew install nkf
 ```
 
+### wgetインストール
+
+```
+brew install wget
+```
+
 ### tmux
 
 初期設定は[ここ参照](https://github.com/taka512/memo/wiki/tmux#initial)
