@@ -62,6 +62,12 @@ brew install wget
 
 初期設定は[ここ参照](https://github.com/taka512/memo/wiki/vim#initial)
 
+### uvインストール
+
+```
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
 ### mysql-clientインストール
 
 ```
