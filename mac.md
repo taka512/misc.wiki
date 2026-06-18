@@ -25,6 +25,12 @@ export PATH=/opt/homebrew/bin:$PATH
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
+### ghosttyを設定
+
+```
+brew install --cask ghostty
+```
+
 ### agを設定
 
 ```
