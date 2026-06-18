@@ -29,6 +29,8 @@ export PATH=/opt/homebrew/bin:$PATH
 
 ```
 brew install --cask ghostty
+## fontのインストール
+brew install --cask font-blex-mono-nerd-font
 ```
 
 ### agを設定
