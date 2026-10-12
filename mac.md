@@ -134,6 +134,13 @@ $ brew install mysql-client
 「.zshrc」のPATHに「/opt/homebrew/opt/mysql-client/bin」を追加
 ```
 
+### gcloudのインストール
+
+```
+brew install --cask gcloud-cli
+```
+
+
 ### nodejsのインストール
 
 ```
